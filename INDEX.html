@@ -1,0 +1,1982 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EcoResort La Porcada · Club Privado · Campaña de Membresías 2026</title>
+<meta name="description" content="EcoResort La Porcada · El Mar-a-Lago del Siglo XXI · Campaña de Captación de Membresías · by Takyma Investment Pioneer">
+
+<!-- ============ TIPOGRAFÍAS HABITUALES DEL PROYECTO ============ -->
+<!-- Cormorant Garamond (titulares serif elegante) + Inter (cuerpo sans-serif) + Montserrat (UI/CTA) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+/* ====================================================================
+   ECORESORT LA PORCADA — HOJA DE ESTILO DE CAMPAÑA
+   Paleta: Deep Ocean Teal · Gold Brass · Cream Sand · Soft White
+   ==================================================================== */
+
+:root {
+  --teal-900: #0A2E36;
+  --teal-800: #144952;
+  --teal-700: #1B5E6A;
+  --teal-600: #26788A;
+  --gold-600: #B8902A;
+  --gold-500: #C9A227;
+  --gold-400: #D4AF37;
+  --gold-300: #E5C766;
+  --cream-50:  #FAF7F0;
+  --cream-100: #F5EFE0;
+  --cream-200: #EDE3CC;
+  --white:     #FFFFFF;
+  --ink-900:   #0F1A1C;
+  --ink-700:   #2A3A3D;
+  --shadow-sm: 0 2px 8px rgba(10,46,54,.08);
+  --shadow-md: 0 8px 28px rgba(10,46,54,.18);
+  --shadow-lg: 0 22px 60px rgba(10,46,54,.32);
+  --serif: 'Cormorant Garamond', 'Times New Roman', serif;
+  --sans:  'Inter', system-ui, -apple-system, sans-serif;
+  --ui:    'Montserrat', 'Inter', sans-serif;
+}
+
+/* ============ FONDO GLOBAL (MEMBEACH.PNG) ============ */
+html, body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--sans);
+  color: var(--ink-900);
+  background-color: var(--teal-900);
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+
+body {
+  background-image:
+    linear-gradient(180deg, rgba(10,46,54,.78) 0%, rgba(10,46,54,.62) 40%, rgba(10,46,54,.72) 100%),
+    url('images/MEMBEACH.PNG');
+  background-size: cover;
+  background-position: center center;
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+/* ============ TOP BAR ============ */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 36px;
+  background: rgba(10,46,54,.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(201,162,39,.35);
+}
+
+.topbar__brand { display: flex; align-items: center; gap: 14px; }
+.topbar__brand img.ecoresort-logo {
+  height: 52px; width: auto; object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,.25));
+}
+.topbar__brand img.promoter-logo {
+  height: 44px; width: auto; object-fit: contain;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,.25)) saturate(1.05);
+}
+.topbar__divider {
+  width: 1px; height: 36px; background: rgba(212,175,55,.45);
+}
+.topbar__name {
+  font-family: var(--serif);
+  color: var(--cream-50);
+  font-size: 18px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  font-weight: 500;
+}
+.topbar__name span { color: var(--gold-400); display: block; font-size: 11px; letter-spacing: .35em; margin-top: 2px; }
+
+.lang-switch {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  background: rgba(255,255,255,.08);
+  border-radius: 999px;
+  border: 1px solid rgba(212,175,55,.3);
+}
+.lang-btn {
+  font-family: var(--ui);
+  font-size: 11px;
+  letter-spacing: .18em;
+  font-weight: 600;
+  padding: 7px 14px;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--cream-100);
+  border: none;
+  cursor: pointer;
+  transition: all .25s ease;
+}
+.lang-btn.active {
+  background: linear-gradient(135deg, var(--gold-500), var(--gold-400));
+  color: var(--teal-900);
+  box-shadow: 0 2px 10px rgba(201,162,39,.35);
+}
+.lang-btn:hover:not(.active) { background: rgba(212,175,55,.18); }
+
+/* ============ HERO ============ */
+.hero {
+  min-height: 92vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 80px 24px 60px;
+  position: relative;
+}
+
+.hero__overline {
+  font-family: var(--ui);
+  font-size: 12px;
+  letter-spacing: .55em;
+  text-transform: uppercase;
+  color: var(--gold-400);
+  margin-bottom: 24px;
+  font-weight: 600;
+}
+.hero__title {
+  font-family: var(--serif);
+  font-size: clamp(42px, 6vw, 88px);
+  font-weight: 500;
+  color: var(--cream-50);
+  line-height: 1.05;
+  margin: 0 0 18px;
+  text-shadow: 0 4px 24px rgba(0,0,0,.5);
+  max-width: 1100px;
+}
+.hero__title em {
+  font-style: italic;
+  color: var(--gold-300);
+  font-weight: 400;
+}
+.hero__subtitle {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(18px, 2vw, 26px);
+  color: var(--cream-200);
+  max-width: 720px;
+  margin: 0 auto 36px;
+  line-height: 1.5;
+}
+.hero__cta-row {
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn {
+  font-family: var(--ui);
+  font-size: 12px;
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding: 16px 34px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all .3s ease;
+  text-decoration: none;
+  display: inline-block;
+  border: 1px solid transparent;
+}
+.btn--primary {
+  background: linear-gradient(135deg, var(--gold-500), var(--gold-400));
+  color: var(--teal-900);
+  box-shadow: var(--shadow-md);
+}
+.btn--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+  background: linear-gradient(135deg, var(--gold-400), var(--gold-300));
+}
+.btn--ghost {
+  background: transparent;
+  color: var(--cream-50);
+  border-color: rgba(212,175,55,.55);
+}
+.btn--ghost:hover {
+  background: rgba(212,175,55,.12);
+  border-color: var(--gold-400);
+}
+
+/* ============ BOTÓN SUTIL BANQUEROS (curiosidad / shimmer) ============ */
+.hero__banker-cta {
+  margin-top: 22px;
+}
+.btn--banker {
+  font-family: var(--ui);
+  font-size: 11px;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  font-weight: 500;
+  padding: 12px 28px;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: color .35s ease, border-color .35s ease, background .35s ease, transform .35s ease, box-shadow .35s ease;
+  text-decoration: none;
+  display: inline-block;
+  background: transparent;
+  color: var(--gold-300);
+  border: 1px solid rgba(212,175,55,.35);
+  position: relative;
+  overflow: hidden;
+}
+.btn--banker::before {
+  content: '';
+  position: absolute;
+  top: 0; left: -100%;
+  width: 60%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(229,199,102,.3), transparent);
+  transition: left .8s ease;
+}
+.btn--banker:hover {
+  color: var(--gold-400);
+  border-color: var(--gold-400);
+  background: rgba(212,175,55,.08);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212,175,55,.2);
+}
+.btn--banker:hover::before {
+  left: 150%;
+}
+
+.hero__scroll {
+  position: absolute;
+  bottom: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--cream-200);
+  font-family: var(--ui);
+  font-size: 10px;
+  letter-spacing: .35em;
+  text-transform: uppercase;
+  opacity: .75;
+}
+.hero__scroll::after {
+  content: '';
+  display: block;
+  width: 1px;
+  height: 36px;
+  background: var(--gold-400);
+  margin: 10px auto 0;
+  animation: scroll-pulse 2s infinite;
+}
+@keyframes scroll-pulse {
+  0%, 100% { opacity: .3; transform: scaleY(.6); }
+  50% { opacity: 1; transform: scaleY(1); }
+}
+
+/* ============ SECCIONES GENERALES ============ */
+section {
+  padding: 100px 24px;
+  position: relative;
+}
+.container {
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+.section-tag {
+  font-family: var(--ui);
+  font-size: 11px;
+  letter-spacing: .45em;
+  text-transform: uppercase;
+  color: var(--gold-400);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 22px;
+}
+.section-tag::before {
+  content: '';
+  width: 32px; height: 1px;
+  background: var(--gold-400);
+}
+
+.section-title {
+  font-family: var(--serif);
+  font-size: clamp(32px, 4vw, 54px);
+  font-weight: 500;
+  color: var(--cream-50);
+  line-height: 1.12;
+  margin: 0 0 28px;
+  max-width: 860px;
+}
+.section-title em { color: var(--gold-300); font-style: italic; font-weight: 400; }
+
+.section-intro {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 22px;
+  color: var(--cream-200);
+  line-height: 1.55;
+  max-width: 760px;
+  margin: 0 0 60px;
+}
+
+.card-light {
+  background: rgba(250,247,240,.97);
+  color: var(--ink-900);
+  border-radius: 4px;
+  padding: 56px 48px;
+  box-shadow: var(--shadow-lg);
+  border-top: 3px solid var(--gold-500);
+}
+.card-dark {
+  background: rgba(20,73,82,.85);
+  color: var(--cream-50);
+  border-radius: 4px;
+  padding: 56px 48px;
+  backdrop-filter: blur(8px);
+  border: 1px solid rgba(212,175,55,.18);
+}
+
+/* ============ SECCIÓN: EL RESORT ============ */
+.resort-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 64px;
+  align-items: center;
+}
+.resort-figure {
+  position: relative;
+}
+.resort-figure img {
+  width: 100%;
+  display: block;
+  border-radius: 4px;
+  box-shadow: var(--shadow-lg);
+}
+.resort-figure figcaption {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 14px;
+  color: var(--cream-200);
+  margin-top: 14px;
+  text-align: center;
+  letter-spacing: .04em;
+}
+.resort-body p {
+  font-family: var(--sans);
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--cream-100);
+  margin: 0 0 18px;
+}
+.resort-stats {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 16px;
+  margin-top: 36px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(212,175,55,.3);
+}
+.stat {
+  text-align: left;
+}
+.stat__value {
+  font-family: var(--serif);
+  font-size: 34px;
+  color: var(--gold-400);
+  font-weight: 600;
+  line-height: 1;
+}
+.stat__label {
+  font-family: var(--ui);
+  font-size: 10px;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--cream-200);
+  margin-top: 8px;
+  line-height: 1.4;
+}
+
+/* ============ SECCIÓN: MEMBRESÍA ============ */
+.membership-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 56px;
+  align-items: center;
+}
+.membership-figure {
+  position: relative;
+}
+.membership-figure img {
+  width: 100%;
+  display: block;
+  border-radius: 4px;
+  box-shadow: var(--shadow-lg);
+}
+.membership-figure::before {
+  content: '';
+  position: absolute;
+  top: -16px; left: -16px;
+  width: 80px; height: 80px;
+  border-top: 2px solid var(--gold-400);
+  border-left: 2px solid var(--gold-400);
+}
+.membership-figure::after {
+  content: '';
+  position: absolute;
+  bottom: -16px; right: -16px;
+  width: 80px; height: 80px;
+  border-bottom: 2px solid var(--gold-400);
+  border-right: 2px solid var(--gold-400);
+}
+
+.membership-body h3 {
+  font-family: var(--serif);
+  font-size: 38px;
+  color: var(--ink-900);
+  margin: 0 0 20px;
+  line-height: 1.15;
+  font-weight: 500;
+}
+.membership-body p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--ink-700);
+  margin: 0 0 18px;
+}
+.membership-list {
+  list-style: none;
+  padding: 0;
+  margin: 28px 0 0;
+}
+.membership-list li {
+  padding: 14px 0 14px 36px;
+  border-bottom: 1px solid rgba(10,46,54,.1);
+  position: relative;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--ink-900);
+  font-weight: 500;
+}
+.membership-list li::before {
+  content: '◆';
+  position: absolute;
+  left: 0; top: 14px;
+  color: var(--gold-500);
+  font-size: 14px;
+}
+.membership-list li:last-child { border-bottom: none; }
+
+/* ============ SECCIÓN: MAPA GLOBAL DE FAMILY OFFICES ============ */
+.map-block {
+  text-align: center;
+  margin-top: 48px;
+}
+.map-block img {
+  width: 100%;
+  max-width: 1000px;
+  display: block;
+  margin: 0 auto;
+  border-radius: 4px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(212,175,55,.25);
+}
+.map-block figcaption {
+  font-family: var(--serif);
+  font-style: italic;
+  color: var(--cream-200);
+  margin-top: 18px;
+  font-size: 15px;
+  letter-spacing: .04em;
+}
+
+.region-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin-top: 56px;
+}
+.region-card {
+  background: rgba(250,247,240,.96);
+  border-radius: 4px;
+  padding: 32px 24px;
+  text-align: left;
+  border-top: 3px solid var(--gold-500);
+  box-shadow: var(--shadow-md);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+.region-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-lg);
+}
+.region-card__pct {
+  font-family: var(--serif);
+  font-size: 52px;
+  font-weight: 600;
+  color: var(--teal-700);
+  line-height: 1;
+}
+.region-card__pct sup { font-size: 22px; vertical-align: super; }
+.region-card__count {
+  font-family: var(--ui);
+  font-size: 12px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--gold-600);
+  margin: 10px 0 16px;
+  font-weight: 600;
+}
+.region-card__name {
+  font-family: var(--serif);
+  font-size: 22px;
+  color: var(--ink-900);
+  margin: 0 0 10px;
+  font-weight: 500;
+}
+.region-card__hubs {
+  font-size: 13px;
+  color: var(--ink-700);
+  line-height: 1.55;
+  margin: 0 0 14px;
+}
+.region-card__focus {
+  font-size: 13px;
+  font-style: italic;
+  color: var(--teal-700);
+  line-height: 1.55;
+  border-top: 1px solid rgba(10,46,54,.1);
+  padding-top: 12px;
+  margin: 0;
+}
+
+/* ============ SECCIÓN: BANCA PRIVADA ============ */
+.banks-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+  margin-top: 48px;
+}
+.bank-col h4 {
+  font-family: var(--serif);
+  font-size: 24px;
+  color: var(--gold-400);
+  margin: 0 0 18px;
+  font-weight: 500;
+  border-bottom: 1px solid rgba(212,175,55,.3);
+  padding-bottom: 12px;
+}
+.bank-col h4 span {
+  display: block;
+  font-family: var(--ui);
+  font-size: 10px;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  color: var(--cream-200);
+  margin-top: 6px;
+  font-weight: 500;
+}
+.bank-col ul {
+  list-style: none;
+  padding: 0; margin: 0;
+}
+.bank-col li {
+  padding: 12px 0 12px 24px;
+  position: relative;
+  font-size: 15px;
+  color: var(--cream-100);
+  border-bottom: 1px solid rgba(212,175,55,.1);
+  line-height: 1.5;
+}
+.bank-col li::before {
+  content: '›';
+  position: absolute;
+  left: 0; top: 11px;
+  color: var(--gold-400);
+  font-size: 18px;
+  font-weight: 700;
+}
+.bank-col li:last-child { border-bottom: none; }
+
+/* ============ SECCIÓN: ESTRATEGIA ============ */
+.strategy-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  margin-top: 48px;
+}
+.strategy-card {
+  background: rgba(250,247,240,.97);
+  border-radius: 4px;
+  padding: 44px 36px;
+  box-shadow: var(--shadow-md);
+  position: relative;
+  border-left: 4px solid var(--gold-500);
+}
+.strategy-card__num {
+  font-family: var(--serif);
+  font-size: 64px;
+  color: rgba(201,162,39,.22);
+  line-height: 1;
+  font-weight: 700;
+  position: absolute;
+  top: 24px; right: 28px;
+}
+.strategy-card h4 {
+  font-family: var(--serif);
+  font-size: 28px;
+  color: var(--ink-900);
+  margin: 0 0 8px;
+  font-weight: 500;
+}
+.strategy-card__tag {
+  font-family: var(--ui);
+  font-size: 10px;
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  color: var(--gold-600);
+  font-weight: 600;
+  margin-bottom: 22px;
+  display: block;
+}
+.strategy-card p {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--ink-700);
+  margin: 0 0 18px;
+}
+.strategy-card ul {
+  list-style: none;
+  padding: 0; margin: 16px 0 0;
+}
+.strategy-card ul li {
+  font-size: 14px;
+  padding: 8px 0 8px 24px;
+  position: relative;
+  color: var(--ink-900);
+  font-weight: 500;
+}
+.strategy-card ul li::before {
+  content: '→';
+  position: absolute;
+  left: 0; top: 8px;
+  color: var(--gold-500);
+  font-weight: 700;
+}
+
+/* ============ SECCIÓN: CTA FINAL ============ */
+.cta-final {
+  text-align: center;
+  padding: 140px 24px;
+  background:
+    linear-gradient(180deg, rgba(10,46,54,.45) 0%, rgba(10,46,54,.85) 100%),
+    url('images/MEMBEACH.PNG');
+  background-size: cover;
+  background-position: center;
+  background-attachment: scroll;
+}
+.cta-final h2 {
+  font-family: var(--serif);
+  font-size: clamp(36px, 5vw, 64px);
+  color: var(--cream-50);
+  font-weight: 500;
+  margin: 0 0 24px;
+  line-height: 1.1;
+}
+.cta-final h2 em { color: var(--gold-300); font-style: italic; }
+.cta-final p {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 22px;
+  color: var(--cream-200);
+  max-width: 640px;
+  margin: 0 auto 40px;
+  line-height: 1.55;
+}
+.cta-final__logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 28px;
+  margin-top: 60px;
+  flex-wrap: wrap;
+}
+.cta-final__logos img {
+  height: 64px;
+  width: auto;
+  filter: drop-shadow(0 4px 12px rgba(0,0,0,.4)) brightness(1.05);
+}
+.cta-final__logos .vbar {
+  width: 1px; height: 50px;
+  background: rgba(212,175,55,.4);
+}
+
+/* ============ SECCIÓN: EXIT STRATEGY ============ */
+.exit-terms {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+  margin-top: 40px;
+}
+.exit-term {
+  background: rgba(250,247,240,.96);
+  border-radius: 4px;
+  padding: 28px 22px;
+  border-left: 3px solid var(--gold-500);
+  box-shadow: var(--shadow-sm);
+}
+.exit-term__num {
+  font-family: var(--serif);
+  font-size: 14px;
+  color: var(--gold-600);
+  letter-spacing: .25em;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+.exit-term h4 {
+  font-family: var(--serif);
+  font-size: 22px;
+  color: var(--ink-900);
+  margin: 0 0 12px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+.exit-term p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--ink-700);
+  margin: 0;
+}
+.exit-example {
+  margin-top: 36px;
+  background: linear-gradient(135deg, var(--teal-800), var(--teal-900));
+  border-radius: 4px;
+  padding: 36px 40px;
+  border-left: 4px solid var(--gold-400);
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 32px;
+  align-items: center;
+}
+.exit-example__label {
+  font-family: var(--ui);
+  font-size: 10px;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  color: var(--gold-300);
+  font-weight: 600;
+}
+.exit-example__text {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 19px;
+  color: var(--cream-50);
+  line-height: 1.5;
+}
+.exit-example__text strong { color: var(--gold-300); font-style: normal; font-weight: 600; }
+.exit-example__figure {
+  text-align: right;
+}
+.exit-example__figure .big {
+  font-family: var(--serif);
+  font-size: 44px;
+  color: var(--gold-400);
+  font-weight: 600;
+  line-height: 1;
+}
+.exit-example__figure .small {
+  font-family: var(--ui);
+  font-size: 11px;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--cream-200);
+  margin-top: 6px;
+}
+
+/* ============ SECCIÓN: CATÁLOGO DE BENEFICIOS ============ */
+.benefit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  margin-top: 48px;
+}
+.benefit-block {
+  background: rgba(250,247,240,.97);
+  border-radius: 4px;
+  padding: 36px 32px;
+  box-shadow: var(--shadow-md);
+  border-top: 3px solid var(--gold-500);
+  position: relative;
+}
+.benefit-block__num {
+  font-family: var(--serif);
+  font-size: 56px;
+  color: rgba(201,162,39,.18);
+  line-height: 1;
+  font-weight: 700;
+  position: absolute;
+  top: 22px; right: 28px;
+}
+.benefit-block h4 {
+  font-family: var(--serif);
+  font-size: 26px;
+  color: var(--ink-900);
+  margin: 0 0 6px;
+  font-weight: 500;
+  line-height: 1.2;
+  padding-right: 70px;
+}
+.benefit-block__std {
+  font-family: var(--ui);
+  font-size: 10px;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--gold-600);
+  font-weight: 600;
+  margin-bottom: 24px;
+  display: block;
+}
+.benefit-item {
+  padding: 16px 0 16px 0;
+  border-top: 1px solid rgba(10,46,54,.08);
+}
+.benefit-item:first-of-type { border-top: none; padding-top: 0; }
+.benefit-item__title {
+  font-family: var(--ui);
+  font-size: 13px;
+  letter-spacing: .08em;
+  font-weight: 600;
+  color: var(--teal-700);
+  margin-bottom: 6px;
+  text-transform: uppercase;
+}
+.benefit-item__desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: var(--ink-700);
+}
+.benefit-item__desc em { color: var(--gold-600); font-style: italic; font-weight: 500; }
+.benefit-tagline {
+  margin-top: 24px;
+  padding: 14px 18px;
+  background: rgba(201,162,39,.12);
+  border-left: 3px solid var(--gold-500);
+  font-size: 13px;
+  font-style: italic;
+  color: var(--teal-800);
+  line-height: 1.5;
+}
+
+/* ============ SECCIÓN: CLAUSE ANNEX (FORMAL) ============ */
+.clause-annex {
+  background: linear-gradient(180deg, #FAF7F0 0%, #F5EFE0 100%);
+  color: var(--ink-900);
+  border-radius: 4px;
+  padding: 64px 64px 48px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(201,162,39,.35);
+  position: relative;
+}
+.clause-annex::before {
+  content: '';
+  position: absolute;
+  top: 10px; left: 10px; right: 10px; bottom: 10px;
+  border: 1px solid rgba(201,162,39,.25);
+  border-radius: 2px;
+  pointer-events: none;
+}
+.clause-annex__header {
+  text-align: center;
+  padding-bottom: 32px;
+  margin-bottom: 36px;
+  border-bottom: 2px solid var(--gold-500);
+  position: relative;
+}
+.clause-annex__header::after {
+  content: '';
+  display: block;
+  width: 60px; height: 2px;
+  background: var(--gold-400);
+  margin: 12px auto 0;
+}
+.clause-annex__eyebrow {
+  display: inline-block;
+  font-family: var(--ui);
+  font-size: 10px;
+  letter-spacing: .35em;
+  text-transform: uppercase;
+  color: var(--gold-600);
+  font-weight: 600;
+  padding: 6px 18px;
+  border: 1px solid var(--gold-500);
+  border-radius: 2px;
+  margin-bottom: 22px;
+}
+.clause-annex__header h2 {
+  font-family: var(--serif);
+  font-size: clamp(28px, 3.5vw, 44px);
+  font-weight: 500;
+  color: var(--ink-900);
+  line-height: 1.15;
+  margin: 0 0 18px;
+}
+.clause-annex__intro {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 16px;
+  color: var(--ink-700);
+  line-height: 1.6;
+  max-width: 820px;
+  margin: 0 auto;
+}
+.clause-articles {
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+.clause-article {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  gap: 28px;
+  align-items: start;
+}
+.clause-article__num {
+  font-family: var(--serif);
+  font-size: 48px;
+  font-weight: 600;
+  color: var(--gold-500);
+  line-height: 1;
+  text-align: center;
+  border-right: 1px solid rgba(201,162,39,.35);
+  padding-right: 20px;
+  letter-spacing: .04em;
+}
+.clause-article__body h3 {
+  font-family: var(--serif);
+  font-size: 22px;
+  color: var(--ink-900);
+  margin: 0 0 10px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.clause-article__body h3 small {
+  display: block;
+  font-family: var(--ui);
+  font-size: 10px;
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  color: var(--gold-600);
+  font-weight: 600;
+  margin-top: 4px;
+}
+.clause-article__body p {
+  font-family: var(--serif);
+  font-size: 15.5px;
+  line-height: 1.75;
+  color: var(--ink-700);
+  margin: 0;
+  text-align: justify;
+  hyphens: auto;
+}
+.clause-annex__footer {
+  margin-top: 40px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(201,162,39,.3);
+  text-align: center;
+}
+.clause-annex__footer span {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 13px;
+  color: var(--ink-700);
+  line-height: 1.55;
+  display: inline-block;
+  max-width: 720px;
+}
+.clause-annex__footer strong {
+  color: var(--gold-600);
+  font-style: normal;
+  font-weight: 600;
+}
+
+/* ============ CASINO LOGO ============ */
+.casino-logo-wrap {
+  margin: 0 0 24px;
+  padding: 18px;
+  background: linear-gradient(135deg, var(--teal-800), var(--teal-900));
+  border-radius: 4px;
+  border: 1px solid rgba(212,175,55,.35);
+  text-align: center;
+  position: relative;
+}
+.casino-logo-wrap::before,
+.casino-logo-wrap::after {
+  content: '';
+  position: absolute;
+  width: 24px; height: 24px;
+  border: 1px solid var(--gold-400);
+}
+.casino-logo-wrap::before { top: 6px; left: 6px; border-right: none; border-bottom: none; }
+.casino-logo-wrap::after { bottom: 6px; right: 6px; border-left: none; border-top: none; }
+.casino-logo-wrap img {
+  max-width: 200px;
+  width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  filter: drop-shadow(0 4px 12px rgba(0,0,0,.4));
+}
+.casino-logo-wrap__caption {
+  font-family: var(--ui);
+  font-size: 10px;
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  color: var(--gold-300);
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+/* ============ FLOOR CALLOUT (Exit Strategy) ============ */
+.floor-callout {
+  margin-top: 36px;
+  background: linear-gradient(135deg, var(--gold-500) 0%, var(--gold-400) 100%);
+  border-radius: 4px;
+  padding: 28px 36px;
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 28px;
+  align-items: center;
+  box-shadow: var(--shadow-md);
+  color: var(--teal-900);
+  border: 1px solid var(--gold-600);
+}
+.floor-callout__badge {
+  font-family: var(--ui);
+  font-size: 10px;
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  font-weight: 700;
+  padding: 8px 14px;
+  background: var(--teal-900);
+  color: var(--gold-300);
+  border-radius: 2px;
+  white-space: nowrap;
+}
+.floor-callout__body {
+  font-family: var(--serif);
+  font-size: 17px;
+  line-height: 1.5;
+  font-weight: 500;
+}
+.floor-callout__body strong { font-weight: 700; }
+.floor-callout__figure { text-align: right; }
+.floor-callout__figure .big {
+  font-family: var(--serif);
+  font-size: 40px;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--teal-900);
+}
+.floor-callout__figure .small {
+  font-family: var(--ui);
+  font-size: 10px;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--teal-800);
+  margin-top: 6px;
+  font-weight: 600;
+}
+
+/* ============ HIGHLIGHTED CLAUSE ARTICLE ============ */
+.clause-article--highlight {
+  background: linear-gradient(135deg, rgba(201,162,39,.12), rgba(212,175,55,.05));
+  border-radius: 4px;
+  padding: 28px 24px;
+  border: 1px solid rgba(201,162,39,.35);
+  border-left: 4px solid var(--gold-500);
+}
+.clause-article--highlight .clause-article__num {
+  color: var(--gold-600);
+}
+.clause-article--highlight .clause-article__body h3 { color: var(--teal-800); }
+.floor-figure {
+  display: inline-block;
+  margin-top: 14px;
+  padding: 10px 20px;
+  background: var(--teal-900);
+  border-radius: 2px;
+  border: 1px solid var(--gold-500);
+}
+.floor-figure .amt {
+  font-family: var(--serif);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--gold-400);
+  line-height: 1;
+}
+.floor-figure .cap {
+  display: block;
+  font-family: var(--ui);
+  font-size: 9px;
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  color: var(--cream-200);
+  font-weight: 500;
+  margin-top: 4px;
+}
+
+/* ============ INSTITUTIONAL REFERRAL SECTION ============ */
+.referral-card {
+  background: linear-gradient(135deg, var(--teal-800), var(--teal-900));
+  border-radius: 4px;
+  padding: 64px 56px;
+  color: var(--cream-50);
+  border: 1px solid rgba(212,175,55,.25);
+  position: relative;
+  overflow: hidden;
+}
+.referral-card::before {
+  content: '';
+  position: absolute;
+  top: -40px; right: -40px;
+  width: 260px; height: 260px;
+  background: radial-gradient(circle, rgba(212,175,55,.15) 0%, transparent 70%);
+  pointer-events: none;
+}
+.referral-header { text-align: center; margin-bottom: 40px; position: relative; }
+.referral-header .section-tag { color: var(--gold-400); }
+.referral-header h2 {
+  font-family: var(--serif);
+  font-size: clamp(28px, 3.5vw, 44px);
+  font-weight: 500;
+  color: var(--cream-50);
+  line-height: 1.15;
+  margin: 0 0 18px;
+}
+.referral-header h2 em { color: var(--gold-300); font-style: italic; }
+.referral-header p {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 17px;
+  color: var(--cream-200);
+  max-width: 760px;
+  margin: 0 auto;
+  line-height: 1.55;
+}
+.referral-figure-box {
+  margin: 0 auto 44px;
+  max-width: 520px;
+  text-align: center;
+  padding: 36px 28px;
+  background: rgba(212,175,55,.08);
+  border: 1px solid var(--gold-500);
+  border-radius: 4px;
+  position: relative;
+}
+.referral-figure-box::before,
+.referral-figure-box::after {
+  content: '';
+  position: absolute;
+  width: 28px; height: 28px;
+  border: 1px solid var(--gold-400);
+}
+.referral-figure-box::before { top: 8px; left: 8px; border-right: none; border-bottom: none; }
+.referral-figure-box::after { bottom: 8px; right: 8px; border-left: none; border-top: none; }
+.referral-figure-box .amount {
+  font-family: var(--serif);
+  font-size: 60px;
+  font-weight: 700;
+  color: var(--gold-400);
+  line-height: 1;
+}
+.referral-figure-box .amount sup { font-size: 26px; vertical-align: super; font-weight: 500; }
+.referral-figure-box .label {
+  font-family: var(--ui);
+  font-size: 11px;
+  letter-spacing: .3em;
+  text-transform: uppercase;
+  color: var(--gold-300);
+  margin-top: 14px;
+  font-weight: 600;
+}
+.referral-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  position: relative;
+}
+.referral-block {
+  background: rgba(250,247,240,.97);
+  border-radius: 4px;
+  padding: 32px 26px;
+  color: var(--ink-900);
+  border-top: 3px solid var(--gold-500);
+  box-shadow: var(--shadow-md);
+}
+.referral-block__num {
+  font-family: var(--serif);
+  font-size: 13px;
+  letter-spacing: .25em;
+  color: var(--gold-600);
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+.referral-block h4 {
+  font-family: var(--serif);
+  font-size: 20px;
+  color: var(--ink-900);
+  margin: 0 0 12px;
+  font-weight: 500;
+  line-height: 1.2;
+}
+.referral-block p {
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--ink-700);
+  margin: 0;
+}
+.referral-block p strong { color: var(--teal-700); font-weight: 600; }
+
+/* ============ FOOTER ============ */
+footer {
+  background: var(--ink-900);
+  color: var(--cream-200);
+  padding: 60px 24px 32px;
+  text-align: center;
+  border-top: 1px solid rgba(212,175,55,.25);
+}
+.footer__brand {
+  font-family: var(--serif);
+  font-size: 22px;
+  color: var(--cream-50);
+  letter-spacing: .12em;
+  margin-bottom: 8px;
+}
+.footer__brand span { color: var(--gold-400); }
+.footer__promo {
+  font-family: var(--ui);
+  font-size: 11px;
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  color: var(--cream-200);
+  margin-bottom: 24px;
+}
+.footer__copy {
+  font-family: var(--ui);
+  font-size: 12px;
+  color: var(--cream-200);
+  letter-spacing: .08em;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255,255,255,.06);
+  margin-top: 16px;
+}
+.footer__copy strong { color: var(--gold-400); letter-spacing: .14em; }
+
+/* ============ RESPONSIVE ============ */
+@media (max-width: 920px) {
+  .resort-grid, .membership-wrap, .strategy-grid, .benefit-grid { grid-template-columns: 1fr; gap: 40px; }
+  .region-grid { grid-template-columns: repeat(2, 1fr); }
+  .banks-grid { grid-template-columns: 1fr; }
+  .referral-grid { grid-template-columns: 1fr; }
+  .resort-stats { grid-template-columns: repeat(2, 1fr); }
+  .exit-terms { grid-template-columns: repeat(2, 1fr); }
+  .exit-example { grid-template-columns: 1fr; gap: 18px; text-align: left; }
+  .exit-example__figure { text-align: left; }
+  .floor-callout { grid-template-columns: 1fr; gap: 16px; text-align: left; }
+  .floor-callout__figure { text-align: left; }
+  .clause-annex { padding: 36px 24px; }
+  .clause-article { grid-template-columns: 1fr; gap: 12px; }
+  .clause-article__num { border-right: none; border-bottom: 1px solid rgba(201,162,39,.35); padding: 0 0 8px; text-align: left; font-size: 32px; }
+  .referral-card { padding: 40px 24px; }
+  .topbar { padding: 12px 18px; }
+  .topbar__name { display: none; }
+  section { padding: 72px 18px; }
+  .card-light, .card-dark { padding: 36px 24px; }
+  .membership-figure::before, .membership-figure::after { display: none; }
+}
+@media (max-width: 560px) {
+  .region-grid, .exit-terms { grid-template-columns: 1fr; }
+  .hero__cta-row { flex-direction: column; width: 100%; }
+  .btn { display: block; width: 100%; }
+  .btn--banker { display: block; width: 100%; text-align: center; }
+}
+
+/* ============ ANIMACIONES LIGHT ============ */
+.fade-up {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .9s ease, transform .9s ease;
+}
+.fade-up.in {
+  opacity: 1;
+  transform: translateY(0);
+}
+</style>
+</head>
+<body>
+
+<!-- ============================================================
+     TOP BAR — Logos + Conmutador de idioma
+     ============================================================ -->
+<header class="topbar">
+  <div class="topbar__brand">
+    <img src="images/ECORESORT.PNG" alt="EcoResort La Porcada" class="ecoresort-logo">
+    <div class="topbar__divider"></div>
+    <img src="images/LOGO.PNG" alt="Takyma Investment Pioneer" class="promoter-logo">
+    <div class="topbar__name">
+      <span data-es="Club Privado" data-en="Private Club">Club Privado</span>
+      EcoResort La Porcada
+    </div>
+  </div>
+  <div class="lang-switch" role="group" aria-label="Language switch">
+    <button class="lang-btn active" data-lang="es">ESPAÑOL</button>
+    <button class="lang-btn" data-lang="en">ENGLISH</button>
+  </div>
+</header>
+
+<!-- ============================================================
+     HERO
+     ============================================================ -->
+<section class="hero">
+  <div class="hero__overline" data-es="Campaña de Captación · Membresías 2026" data-en="Member Acquisition Campaign · 2026">Campaña de Captación · Membresías 2026</div>
+  <h1 class="hero__title">
+    <span data-es="El" data-en="The">El</span>
+    <em data-es="Mar-a-Lago del Siglo XXI" data-en="Mar-a-Lago of the 21st Century">Mar-a-Lago del Siglo XXI</em>
+  </h1>
+  <p class="hero__subtitle" data-es="Una isla privada de 347 hectáreas en Panamá. Aduana propia, pista de aterrizaje, dos marinas y un club de bienestar y juego reservado a las grandes fortunas del mundo." data-en="A 347-hectare private island in Panama. Its own customs, landing strip, two marinas and a wellness &amp; private gaming club reserved for the world's greatest fortunes.">
+    Una isla privada de 347 hectáreas en Panamá. Aduana propia, pista de aterrizaje, dos marinas y un club de bienestar y juego reservado a las grandes fortunas del mundo.
+  </p>
+  <div class="hero__cta-row">
+    <a href="#membresia" class="btn btn--primary" data-es="Solicitar Invitación" data-en="Request Invitation">Solicitar Invitación</a>
+    <a href="#estrategia" class="btn btn--ghost" data-es="Estructura de la Campaña" data-en="Campaign Structure">Estructura de la Campaña</a>
+  </div>
+  <div class="hero__banker-cta">
+    <a href="#referral" class="btn--banker" data-es="Banqueros &amp; Family Offices · Descubra su premio →" data-en="Bankers &amp; Family Offices · Discover your prize →">Banqueros &amp; Family Offices · Descubra su premio →</a>
+  </div>
+  <div class="hero__scroll" data-es="Deslizar" data-en="Scroll">Deslizar</div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 1 — EL RESORT
+     ============================================================ -->
+<section id="resort">
+  <div class="container">
+    <div class="resort-grid">
+      <figure class="resort-figure fade-up">
+        <img src="images/MEMEXECUTIVE.PNG" alt="Membresía Ejecutiva EcoResort La Porcada">
+        <figcaption data-es="Membresía Ejecutiva · La Porcada" data-en="Executive Membership · La Porcada">Membresía Ejecutiva · La Porcada</figcaption>
+      </figure>
+      <div class="resort-body fade-up">
+        <span class="section-tag" data-es="El Proyecto" data-en="The Project">El Proyecto</span>
+        <h2 class="section-title" data-es="Un refugio soberano para el <em>1%</em> global" data-en="A sovereign refuge for the global <em>1%</em>">
+          Un refugio soberano para el <em>1%</em> global
+        </h2>
+        <p data-es="En el corazón del Caribe panameño, EcoResort La Porcada despliega 347 hectáreas de isla privada con apenas un 5% de huella de desarrollo. Cada metro cuadrado construido está calibrado para preservar el ecosistema y, al mismo tiempo, ofrecer el más alto nivel de privacidad operativa jamás concebido en la región." data-en="In the heart of the Panamanian Caribbean, EcoResort La Porcada unfolds 347 hectares of private island with only 5% development footprint. Every built square meter is calibrated to preserve the ecosystem while delivering the highest level of operational privacy ever conceived in the region.">
+          En el corazón del Caribe panameño, EcoResort La Porcada despliega 347 hectáreas de isla privada con apenas un 5% de huella de desarrollo.
+        </p>
+        <p data-es="La isla opera como un micro-estado soberano: dispone de aduana propia, pista de aterrizaje para jets privados, dos marinas de aguas profundas y un club privado de bienestar y juego. El inventario residencial se compone de 100 suites en el hotel, 50 overwater villas, 50 shoreline villas y 8 mansiones off-market, todas reservadas a un club cerrado de miembros." data-en="The island operates as a sovereign micro-state: it has its own customs, a landing strip for private jets, two deep-water marinas and a private wellness and gaming club. The residential inventory comprises 100 hotel suites, 50 overwater villas, 50 shoreline villas and 8 off-market mansions, all reserved for a closed club of members.">
+          La isla opera como un micro-estado soberano: dispone de aduana propia, pista de aterrizaje, dos marinas y un club privado.
+        </p>
+        <div class="resort-stats">
+          <div class="stat">
+            <div class="stat__value">347</div>
+            <div class="stat__label" data-es="Hectáreas Privadas" data-en="Private Hectares">Hectáreas Privadas</div>
+          </div>
+          <div class="stat">
+            <div class="stat__value">5<sup>%</sup></div>
+            <div class="stat__label" data-es="Huella Desarrollo" data-en="Development Footprint">Huella Desarrollo</div>
+          </div>
+          <div class="stat">
+            <div class="stat__value">100</div>
+            <div class="stat__label" data-es="Suites de Hotel" data-en="Hotel Suites">Suites de Hotel</div>
+          </div>
+          <div class="stat">
+            <div class="stat__value">100</div>
+            <div class="stat__label" data-es="Villas (50+50)" data-en="Villas (50+50)">Villas (50+50)</div>
+          </div>
+          <div class="stat">
+            <div class="stat__value">8</div>
+            <div class="stat__label" data-es="Mansiones Off-Market" data-en="Off-Market Mansions">Mansiones Off-Market</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 2 — MEMBRESÍA
+     ============================================================ -->
+<section id="membresia">
+  <div class="container">
+    <div class="card-light fade-up">
+      <div class="membership-wrap">
+        <figure class="membership-figure">
+          <img src="images/MEMEXECUTIVE.PNG" alt="Membresía Ejecutiva">
+        </figure>
+        <div class="membership-body">
+          <span class="section-tag" data-es="Membresía Ejecutiva" data-en="Executive Membership">Membresía Ejecutiva</span>
+          <h3 data-es="Una membresía concebida como <em>activo</em>, no como gasto" data-en="A membership conceived as an <em>asset</em>, not an expense">
+            Una membresía concebida como <em>activo</em>, no como gasto
+          </h3>
+          <p data-es="La membresía del Club La Porcada no se ofrece al mercado masivo. Se distribuye exclusivamente a través de Family Offices y Banca Privada Global, garantizando una curaduría rigurosa del perfil de cada miembro y un ambiente de relación peer-to-peer entre las mayores fortunas del planeta." data-en="Membership in Club La Porcada is not offered to the mass market. It is distributed exclusively through Family Offices and Global Private Banking, ensuring rigorous curation of each member's profile and a peer-to-peer relationship environment among the world's greatest fortunes.">
+            La membresía del Club La Porcada no se ofrece al mercado masivo. Se distribuye exclusivamente a través de Family Offices y Banca Privada Global.
+          </p>
+          <ul class="membership-list">
+            <li data-es="Acceso soberano a isla privada con aduana propia y aeródromo" data-en="Sovereign access to private island with own customs and aerodrome">Acceso soberano a isla privada con aduana propia y aeródromo</li>
+            <li data-es="Copropiedad o refugio patrimonial de ultra-seguridad y longevidad" data-en="Co-ownership or ultra-security and longevity wealth refuge">Copropiedad o refugio patrimonial de ultra-seguridad y longevidad</li>
+            <li data-es="Private Gaming &amp; Social Club «Montecarlo del Pacífico» + wellness y gastronomía de autor" data-en="Private Gaming &amp; Social Club «Montecarlo del Pacífico» + wellness and signature gastronomy">Private Gaming &amp; Social Club «Montecarlo del Pacífico» + wellness y gastronomía de autor</li>
+            <li data-es="Prioridad de asignación sobre 100 suites, 100 villas y 8 mansiones" data-en="Priority allocation over 100 suites, 100 villas and 8 mansions">Prioridad de asignación sobre 100 suites, 100 villas y 8 mansiones</li>
+            <li data-es="Programa de coinversión privada (private equity / real estate)" data-en="Private co-investment programme (private equity / real estate)">Programa de coinversión privada (private equity / real estate)</li>
+            <li data-es="Exit Strategy estructurada: ventana 36 meses + suelo garantizado de $150.000 USD" data-en="Structured Exit Strategy: 36-month window + $150,000 USD guaranteed floor">Exit Strategy estructurada: ventana 36 meses + suelo garantizado de $150.000 USD</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 3 — EXIT STRATEGY (CLÁUSULA DE LIQUIDEZ)
+     ============================================================ -->
+<section id="exit-strategy">
+  <div class="container">
+    <div class="card-light fade-up">
+      <span class="section-tag" data-es="Exit Strategy · Club Executives" data-en="Exit Strategy · Club Executives">Exit Strategy · Club Executives</span>
+      <h2 class="section-title" style="color: var(--ink-900);" data-es="Cláusula de Liquidez y Derechos de <em>Recompra</em>" data-en="Liquidity Clause and <em>Repurchase</em> Rights">
+        Cláusula de Liquidez y Derechos de <em>Recompra</em>
+      </h2>
+      <p class="section-intro" style="color: var(--ink-700); margin-bottom: 0;" data-es="El modelo de membresía del Club Executives incorpora una ventana de salida estructurada diseñada para brindar certeza jurídica y liquidez a las Family Offices e inversores globalmente, protegiendo al mismo tiempo el flujo de caja y los márgenes financieros del desarrollo." data-en="The Club Executives membership model incorporates a structured exit window designed to provide legal certainty and liquidity to Family Offices and global investors, while protecting the development's cash flow and financial margins.">
+        El modelo de membresía del Club Executives incorpora una ventana de salida estructurada diseñada para brindar certeza jurídica y liquidez a las Family Offices e inversores globalmente, protegiendo al mismo tiempo el flujo de caja y los márgenes financieros del desarrollo.
+      </p>
+
+      <div class="exit-terms">
+        <div class="exit-term">
+          <div class="exit-term__num">01</div>
+          <h4 data-es="Ventana de Salida" data-en="Exit Window">Ventana de Salida</h4>
+          <p data-es="Ejercitable a partir de los 36 meses desde la adquisición formal de la membresía." data-en="Exercisable from 36 months after formal membership acquisition.">
+            Ejercitable a partir de los 36 meses desde la adquisición formal de la membresía.
+          </p>
+        </div>
+        <div class="exit-term">
+          <div class="exit-term__num">02</div>
+          <h4 data-es="Base de Cálculo" data-en="Calculation Base">Base de Cálculo</h4>
+          <p data-es="Se ejecuta estrictamente sobre el Valor Nominal de la cuota de admisión (Joining Fee) pagada originalmente." data-en="Executed strictly on the Nominal Value of the originally paid admission fee (Joining Fee).">
+            Se ejecuta estrictamente sobre el Valor Nominal de la cuota de admisión (Joining Fee) pagada originalmente.
+          </p>
+        </div>
+        <div class="exit-term">
+          <div class="exit-term__num">03</div>
+          <h4 data-es="Descuento por Antigüedad" data-en="Seniority Discount">Descuento por Antigüedad</h4>
+          <p data-es="Deducción del 5% anual sobre el valor nominal por cada año transcurrido desde la apertura oficial y puesta en marcha del resort." data-en="5% annual deduction on nominal value for each year elapsed since the resort's official opening and operation.">
+            Deducción del 5% anual sobre el valor nominal por cada año transcurrido desde la apertura oficial y puesta en marcha del resort.
+          </p>
+        </div>
+        <div class="exit-term">
+          <div class="exit-term__num">04</div>
+          <h4 data-es="Exclusión de Plusvalía" data-en="Capital Gain Exclusion">Exclusión de Plusvalía</h4>
+          <p data-es="El club o desarrollador no abonará plusvalía alguna sobre la membresía. Cualquier apreciación del valor inmobiliario del entorno insular permanece al margen de esta cuota de acceso." data-en="The club or developer will not pay any capital gain on the membership. Any appreciation of the island's real estate value remains outside this access fee.">
+            El club o desarrollador no abonará plusvalía alguna sobre la membresía. Cualquier apreciación del valor inmobiliario del entorno insular permanece al margen de esta cuota de acceso.
+          </p>
+        </div>
+      </div>
+
+      <div class="floor-callout fade-up">
+        <div class="floor-callout__badge" data-es="Suelo Garantizado" data-en="Guaranteed Floor">Suelo Garantizado</div>
+        <div class="floor-callout__body" data-es="No obstante la deducción anual, el valor de recompra está protegido por un <strong>Suelo de Liquidez absoluto</strong>: el pago de recompra jamás depreciará por debajo del umbral garantizado, asegurando la preservación patrimonial a largo plazo para Family Offices." data-en="Notwithstanding the annual deduction, the redemption value is protected by an <strong>absolute Liquidity Floor</strong>: the buyback payout shall never depreciate below the guaranteed threshold, ensuring long-term capital preservation for Family Offices.">
+          No obstante la deducción anual, el valor de recompra está protegido por un Suelo de Liquidez absoluto.
+        </div>
+        <div class="floor-callout__figure">
+          <div class="big">$150K</div>
+          <div class="small" data-es="Suelo de Liquidez" data-en="Liquidity Floor">Suelo de Liquidez</div>
+        </div>
+      </div>
+
+      <div class="exit-example">
+        <div class="exit-example__label" data-es="Ejemplo de aplicación" data-en="Worked example">Ejemplo de aplicación</div>
+        <div class="exit-example__text" data-es="Una membresía <strong>Tier II de $250.000 USD</strong> cuyos derechos sean ejercidos al cabo de 4 años de operación activa del resort recibirá un reembolso de <strong>$200.000 USD</strong> ($250.000 nominales menos un 20% de amortización acumulada)." data-en="A <strong>Tier II membership of $250,000 USD</strong> whose rights are exercised after 4 years of active resort operation will receive a <strong>$200,000 USD</strong> refund ($250,000 nominal less 20% accumulated amortization).">
+          Una membresía Tier II de $250.000 USD cuyos derechos sean ejercidos al cabo de 4 años de operación activa del resort recibirá un reembolso de $200.000 USD.
+        </div>
+        <div class="exit-example__figure">
+          <div class="big">$200K</div>
+          <div class="small" data-es="Reembolso a 4 años" data-en="Refund at year 4">Reembolso a 4 años</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 4 — ANEXO LEGAL: CLÁUSULA FORMAL DE RECOMPRA
+     ============================================================ -->
+<section id="clausula-formal">
+  <div class="container">
+    <div class="clause-annex fade-up">
+      <div class="clause-annex__header">
+        <span class="clause-annex__eyebrow" data-es="Anexo Legal · Club Executives" data-en="Legal Annex · Club Executives">Anexo Legal · Club Executives</span>
+        <h2 data-es="Recompra de Membresía y Suelo de Liquidez Garantizado" data-en="Membership Redemption &amp; Guaranteed Liquidity Floor">Recompra de Membresía y Suelo de Liquidez Garantizado</h2>
+        <p class="clause-annex__intro" data-es="Cláusula formal aplicable a los titulares de membresía Founders, Overwater Villas y Global Executive Associates. Lectura contractual obligatoria para Banca Privada, Family Offices y clientes finales antes de la adquisición formal." data-en="Formal clause applicable to holders of Founders, Overwater Villas and Global Executive Associates memberships. Contractual reading required for Private Banking, Family Offices and end clients prior to formal acquisition.">
+          Cláusula formal aplicable a los titulares de membresía Founders, Overwater Villas y Global Executive Associates. Lectura contractual obligatoria para Banca Privada, Family Offices y clientes finales antes de la adquisición formal.
+        </p>
+      </div>
+
+      <div class="clause-articles">
+        <article class="clause-article">
+          <div class="clause-article__num">I</div>
+          <div class="clause-article__body">
+            <h3 data-es="Términos de Recompra" data-en="Redemption Terms">
+              Términos de Recompra
+              <small data-es="Artículo I" data-en="Article I">Artículo I</small>
+            </h3>
+            <p data-es="Los titulares de una membresía del Club Executives tendrán derecho a solicitar la recompra de sus derechos de membresía al operador del resort, ejercitable estrictamente después de un período de bloqueo obligatorio de 36 meses desde la fecha inicial de compra." data-en="Holders of a Club Executives membership shall have the right to request the redemption of their membership rights to the resort operator, exercisable strictly after a mandatory lock-up period of 36 months from the initial date of purchase.">
+              Los titulares de una membresía del Club Executives tendrán derecho a solicitar la recompra de sus derechos de membresía al operador del resort, ejercitable estrictamente después de un período de bloqueo obligatorio de 36 meses desde la fecha inicial de compra.
+            </p>
+          </div>
+        </article>
+
+        <article class="clause-article">
+          <div class="clause-article__num">II</div>
+          <div class="clause-article__body">
+            <h3 data-es="Valoración y Deducción Anual" data-en="Valuation &amp; Annual Deduction">
+              Valoración y Deducción Anual
+              <small data-es="Artículo II" data-en="Article II">Artículo II</small>
+            </h3>
+            <p data-es="El pago de recompra se calculará sobre la cuota nominal original de admisión (Joining Fee), menos una deducción operativa del 5% anual por cada año completo transcurrido desde la apertura comercial oficial del resort." data-en="The redemption payout shall be calculated on the original nominal joining fee, minus an operational deduction of 5% per annum for each full year elapsed since the official commercial opening of the resort.">
+              El pago de recompra se calculará sobre la cuota nominal original de admisión, menos una deducción operativa del 5% anual por cada año completo transcurrido desde la apertura comercial oficial del resort.
+            </p>
+          </div>
+        </article>
+
+        <article class="clause-article clause-article--highlight">
+          <div class="clause-article__num">III</div>
+          <div class="clause-article__body">
+            <h3 data-es="Suelo de Liquidez Garantizado" data-en="Guaranteed Liquidity Floor">
+              Suelo de Liquidez Garantizado
+              <small data-es="Artículo III · Protección Patrimonial" data-en="Article III · Capital Protection">Artículo III · Protección Patrimonial</small>
+            </h3>
+            <p data-es="No obstante el calendario de deducción anual, el valor de recompra está protegido contractualmente por un <strong>Suelo de Liquidez absoluto de $150.000 USD</strong>. En ninguna circunstancia el pago de recompra podrá depreciarse por debajo de este umbral garantizado, asegurando la preservación patrimonial a largo plazo para las Family Offices." data-en="Notwithstanding the annual deduction schedule, the redemption value is contractually protected by an <strong>absolute Liquidity Floor of $150,000 USD</strong>. Under no circumstances shall the buyback payout depreciate below this guaranteed threshold, ensuring long-term capital preservation for Family Offices.">
+              No obstante el calendario de deducción anual, el valor de recompra está protegido contractualmente por un Suelo de Liquidez absoluto de $150.000 USD.
+            </p>
+            <div class="floor-figure">
+              <span class="amt">$150,000 USD</span>
+              <span class="cap" data-es="Umbral contractual mínimo" data-en="Contractual minimum threshold">Umbral contractual mínimo</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="clause-article">
+          <div class="clause-article__num">IV</div>
+          <div class="clause-article__body">
+            <h3 data-es="Exclusión de Ganancias de Capital" data-en="Exclusion of Capital Gains">
+              Exclusión de Ganancias de Capital
+              <small data-es="Artículo IV" data-en="Article IV">Artículo IV</small>
+            </h3>
+            <p data-es="Los pagos de recompra se basan estrictamente en mecánica de valor nominal y no incluirán ni distribuirán apreciación de capital inmobiliario ni plusvalía de mercado." data-en="Redemption payouts are based strictly on nominal value mechanics and shall not include or distribute real estate capital appreciation or market plusvalía.">
+              Los pagos de recompra se basan estrictamente en mecánica de valor nominal y no incluirán ni distribuirán apreciación de capital inmobiliario ni plusvalía de mercado.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div class="clause-annex__footer">
+        <span data-es="Esta cláusula forma parte integral del <strong>Contrato de Membresía del Club Executives</strong> y se rige por las leyes de la República de Panamá. La versión en inglés del presente anexo prevalecerá en caso de discrepancia interpretativa." data-en="This clause forms an integral part of the <strong>Club Executives Membership Agreement</strong> and is governed by the laws of the Republic of Panama. The English version of this annex shall prevail in case of interpretive discrepancy.">
+          Esta cláusula forma parte integral del Contrato de Membresía del Club Executives y se rige por las leyes de la República de Panamá.
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 5 — CATÁLOGO DE BENEFICIOS EXCLUSIVOS
+     ============================================================ -->
+<section id="beneficios">
+  <div class="container">
+    <div class="fade-up" style="text-align:center;">
+      <span class="section-tag" data-es="Catálogo Integral" data-en="Comprehensive Catalog">Catálogo Integral</span>
+      <h2 class="section-title" style="margin-left:auto;margin-right:auto;" data-es="Beneficios exclusivos <em>en el Resort</em>" data-en="Exclusive benefits <em>at the Resort</em>">
+        Beneficios exclusivos <em>en el Resort</em>
+      </h2>
+      <p class="section-intro" style="margin-left:auto;margin-right:auto;" data-es="Los miembros del club acceden a un ecosistema insular donde la baja densidad (solo el 5% de ocupación en 347 hectáreas) y la autonomía operativa garantizan un nivel inédito de anonimato y confort." data-en="Club members access an island ecosystem where low density (only 5% occupancy across 347 hectares) and operational autonomy guarantee an unprecedented level of anonymity and comfort.">
+        Los miembros del club acceden a un ecosistema insular donde la baja densidad y la autonomía operativa garantizan un nivel inédito de anonimato y confort.
+      </p>
+    </div>
+
+    <div class="benefit-grid">
+      <!-- 01 · Logística y Soberanía -->
+      <div class="benefit-block fade-up">
+        <div class="benefit-block__num">01</div>
+        <h4 data-es="Logística y Soberanía Directa" data-en="Direct Logistics &amp; Sovereignty">Logística y Soberanía Directa</h4>
+        <span class="benefit-block__std" data-es="Micro-estado insular operativo" data-en="Operational island micro-state">Micro-estado insular operativo</span>
+        <div class="benefit-item">
+          <div class="benefit-item__title" data-es="Aterrizaje en Pista Privada" data-en="Private Runway Landing">Aterrizaje en Pista Privada</div>
+          <p class="benefit-item__desc" data-es="Acceso prioritario y derecho de pista para aeronaves privadas de medio y gran tamaño." data-en="Priority access and runway rights for medium and large private aircraft.">Acceso prioritario y derecho de pista para aeronaves privadas de medio y gran tamaño.</p>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-item__title" data-es="Gestión de Aduana e Inmigración In-Situ" data-en="On-Site Customs &amp; Immigration">Gestión de Aduana e Inmigración In-Situ</div>
+          <p class="benefit-item__desc" data-es="Trámite migratorio y aduanero directo en la isla a la llegada, evitando el paso por terminales continentales." data-en="Direct immigration and customs processing on the island upon arrival, bypassing continental terminals.">Trámite migratorio y aduanero directo en la isla a la llegada, evitando el paso por terminales continentales.</p>
+        </div>
+      </div>
+
+      <!-- 02 · Infraestructura Náutica -->
+      <div class="benefit-block fade-up">
+        <div class="benefit-block__num">02</div>
+        <h4 data-es="Infraestructura Náutica y Marinas" data-en="Nautical Infrastructure &amp; Marinas">Infraestructura Náutica y Marinas</h4>
+        <span class="benefit-block__std" data-es="Doble marina de aguas profundas" data-en="Twin deep-water marina">Doble marina de aguas profundas</span>
+        <div class="benefit-item">
+          <div class="benefit-item__title" data-es="Atraque Prioritario en Doble Marina" data-en="Priority Berthing at Twin Marina">Atraque Prioritario en Doble Marina</div>
+          <p class="benefit-item__desc" data-es="Puestos reservados en la marina de aguas profundas para superyates y embarcaciones de apoyo." data-en="Reserved berths at the deep-water marina for superyachts and support vessels.">Puestos reservados en la marina de aguas profundas para superyates y embarcaciones de apoyo.</p>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-item__title" data-es="Servicios Marítimos Integrales" data-en="Comprehensive Maritime Services">Servicios Marítimos Integrales</div>
+          <p class="benefit-item__desc" data-es="Avituallamiento, atención a tripulaciones, mantenimiento y custodia náutica bajo estándares de la cadena." data-en="Provisioning, crew services, maintenance and nautical custody under chain standards.">Avituallamiento, atención a tripulaciones, mantenimiento y custodia náutica bajo estándares de la cadena.</p>
+        </div>
+      </div>
+
+      <!-- 03 · Santuario de Salud y Longevidad -->
+      <div class="benefit-block fade-up">
+        <div class="benefit-block__num">03</div>
+        <h4 data-es="Santuario de Salud y Longevidad" data-en="Health &amp; Longevity Sanctuary">Santuario de Salud y Longevidad</h4>
+        <span class="benefit-block__std" data-es="Estándar COMO Shambhala" data-en="COMO Shambhala Standard">Estándar COMO Shambhala</span>
+        <div class="benefit-item">
+          <div class="benefit-item__title" data-es="Evaluación y Programas Personalizados" data-en="Assessment &amp; Personalized Programs">Evaluación y Programas Personalizados</div>
+          <p class="benefit-item__desc" data-es="Diagnósticos de medicina preventiva, terapias de longevidad y retiros holísticos." data-en="Preventive medicine diagnostics, longevity therapies and holistic retreats.">Diagnósticos de medicina preventiva, terapias de longevidad y retiros holísticos.</p>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-item__title" data-es="Atención Preferente" data-en="Preferred Care">Atención Preferente</div>
+          <p class="benefit-item__desc" data-es="Tratamientos privados disponibles tanto en el complejo central de wellness como en las villas." data-en="Private treatments available both at the central wellness complex and in the villas.">Tratamientos privados disponibles tanto en el complejo central de wellness como en las villas.</p>
+        </div>
+      </div>
+
+      <!-- 04 · Privilegios de Estancia y Círculo Social -->
+      <div class="benefit-block fade-up">
+        <div class="benefit-block__num">04</div>
+        <h4 data-es="Privilegios de Estancia y Círculo Social Privado" data-en="Stay Privileges &amp; Private Social Circle">Privilegios de Estancia y Círculo Social Privado</h4>
+        <span class="benefit-block__std" data-es="100 suites · 100 villas · 8 mansiones" data-en="100 suites · 100 villas · 8 mansions">100 suites · 100 villas · 8 mansiones</span>
+        <div class="casino-logo-wrap">
+          <img src="images/MONTEPACI.PNG" alt="Montepací Casino · Montecarlo del Pacífico">
+          <div class="casino-logo-wrap__caption" data-es="Montepací · Montecarlo del Pacífico" data-en="Montepací · Montecarlo del Pacífico">Montepací · Montecarlo del Pacífico</div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-item__title" data-es="Reserva Preferente" data-en="Priority Booking">Reserva Preferente</div>
+          <p class="benefit-item__desc" data-es="Acceso garantizado en épocas de alta demanda para la reserva de las 100 suites, 50 overwater villas, 50 shoreline villas y las 8 mansiones off-market." data-en="Guaranteed access in high-demand seasons for booking the 100 suites, 50 overwater villas, 50 shoreline villas and the 8 off-market mansions.">Acceso garantizado en épocas de alta demanda para las 100 suites, 50 overwater villas, 50 shoreline villas y 8 mansiones off-market.</p>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-item__title" data-es="Private Gaming &amp; Social Club" data-en="Private Gaming &amp; Social Club">Private Gaming &amp; Social Club</div>
+          <p class="benefit-item__desc" data-es="Acceso exclusivo a los salones privados de juego y salas VIP directivas." data-en="Exclusive access to private gaming rooms and executive VIP lounges.">Acceso exclusivo a los salones privados de juego y salas VIP directivas.</p>
+          <div class="benefit-tagline" data-es="«Montecarlo del Pacífico» — denominación privada del casino del club." data-en="«Montecarlo del Pacífico» — the club casino's private designation.">«Montecarlo del Pacífico» — denominación privada del casino del club.</div>
+        </div>
+        <div class="benefit-item">
+          <div class="benefit-item__title" data-es="Mayordomía Dedicada" data-en="Dedicated Butler Service">Mayordomía Dedicada</div>
+          <p class="benefit-item__desc" data-es="Servicio de conserjería personal 24/7 y asistencia de mayordomo durante toda la estancia." data-en="24/7 personal concierge service and butler assistance throughout the stay.">Servicio de conserjería personal 24/7 y asistencia de mayordomo durante toda la estancia.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 5 — MAPA GLOBAL DE FAMILY OFFICES
+     ============================================================ -->
+<section id="mapa">
+  <div class="container">
+    <div class="fade-up" style="text-align:center;">
+      <span class="section-tag" data-es="Mercado Objetivo" data-en="Target Market">Mercado Objetivo</span>
+      <h2 class="section-title" style="margin-left:auto;margin-right:auto;" data-es="El mapa global de las <em>8.000</em> Family Offices" data-en="The global map of the <em>8,000</em> Family Offices">
+        El mapa global de las <em>8.000</em> Family Offices
+      </h2>
+      <p class="section-intro" style="margin-left:auto;margin-right:auto;" data-es="Se estima que existen aproximadamente 8.000 a 8.100 Single-Family Offices puras en el mundo; más de 10.000 a 20.000 si se contabilizan estructuras híbridas, Multi-Family Offices y holdings privados de inversión. Es nuestro universo de captación." data-en="An estimated 8,000 to 8,100 pure Single-Family Offices exist worldwide; over 10,000 to 20,000 when counting hybrid structures, Multi-Family Offices and private investment holdings. This is our acquisition universe.">
+        Se estima que existen aproximadamente 8.000 a 8.100 Single-Family Offices puras en el mundo; más de 10.000 a 20.000 si se contabilizan estructuras híbridas, Multi-Family Offices y holdings privados de inversión.
+      </p>
+    </div>
+
+    <figure class="map-block fade-up">
+      <img src="images/PORCADAMUNDO.PNG" alt="Mapa terráqueo con ubicación de Family Offices">
+      <figcaption data-es="Distribución geográfica de las Single-Family Offices activas en el mundo" data-en="Geographic distribution of active Single-Family Offices worldwide">
+        Distribución geográfica de las Single-Family Offices activas en el mundo
+      </figcaption>
+    </figure>
+
+    <div class="region-grid">
+      <div class="region-card fade-up">
+        <div class="region-card__pct">40<sup>%</sup></div>
+        <div class="region-card__count" data-es="≈ 3.180 oficinas" data-en="≈ 3,180 offices">≈ 3.180 oficinas</div>
+        <h4 class="region-card__name" data-es="América del Norte" data-en="North America">América del Norte</h4>
+        <p class="region-card__hubs" data-es="Hubs: Nueva York, Chicago, San Francisco, Palm Beach, Toronto." data-en="Hubs: New York, Chicago, San Francisco, Palm Beach, Toronto.">
+          Hubs: Nueva York, Chicago, San Francisco, Palm Beach, Toronto.
+        </p>
+        <p class="region-card__focus" data-es="Alta concentración de fortunas tecnológicas y financieras; gran propensión a invertir en activos inmobiliarios tangibles fuera de EE. UU." data-en="High concentration of tech and traditional financial wealth; strong propensity to invest in tangible real estate assets outside the U.S.">
+          Alta concentración de fortunas tecnológicas y financieras; gran propensión a invertir en activos inmobiliarios tangibles fuera de EE. UU.
+        </p>
+      </div>
+
+      <div class="region-card fade-up">
+        <div class="region-card__pct">29<sup>%</sup></div>
+        <div class="region-card__count" data-es="≈ 2.290 oficinas" data-en="≈ 2,290 offices">≈ 2.290 oficinas</div>
+        <h4 class="region-card__name" data-es="Asia-Pacífico (APAC)" data-en="Asia-Pacific (APAC)">Asia-Pacífico (APAC)</h4>
+        <p class="region-card__hubs" data-es="Hubs: Singapur, Hong Kong, Sídney, Tokio." data-en="Hubs: Singapore, Hong Kong, Sydney, Tokyo.">
+          Hubs: Singapur, Hong Kong, Sídney, Tokio.
+        </p>
+        <p class="region-card__focus" data-es="Mercado de mayor dinamismo y crecimiento de nuevas fortunas (first-generation wealth); buscan refugios seguros soberanos en Occidente." data-en="Most dynamic market with the fastest growth of new fortunes (first-generation wealth); they seek sovereign safe refuges in the West.">
+          Mercado de mayor dinamismo y crecimiento de nuevas fortunas; buscan refugios seguros soberanos en Occidente.
+        </p>
+      </div>
+
+      <div class="region-card fade-up">
+        <div class="region-card__pct">25<sup>%</sup></div>
+        <div class="region-card__count" data-es="≈ 2.020 oficinas" data-en="≈ 2,020 offices">≈ 2.020 oficinas</div>
+        <h4 class="region-card__name" data-es="Europa" data-en="Europe">Europa</h4>
+        <p class="region-card__hubs" data-es="Hubs: Zúrich, Ginebra, Londres, Mónaco, París." data-en="Hubs: Zurich, Geneva, London, Monaco, Paris.">
+          Hubs: Zúrich, Ginebra, Londres, Mónaco, París.
+        </p>
+        <p class="region-card__focus" data-es="Tradición centenaria en gestión patrimonial conservadora; enorme atracción por la multipropiedad en islas privadas y clubes exclusivos." data-en="Centuries-old tradition in conservative wealth management; huge attraction to fractional ownership in private islands and exclusive clubs.">
+          Tradición centenaria en gestión patrimonial conservadora; enorme atracción por la multipropiedad en islas privadas.
+        </p>
+      </div>
+
+      <div class="region-card fade-up">
+        <div class="region-card__pct">6<sup>%</sup></div>
+        <div class="region-card__count" data-es="≈ 480 oficinas" data-en="≈ 480 offices">≈ 480 oficinas</div>
+        <h4 class="region-card__name" data-es="Oriente Medio y LatAm" data-en="Middle East &amp; LatAm">Oriente Medio y LatAm</h4>
+        <p class="region-card__hubs" data-es="Hubs: Dubái, Abu Dabi, São Paulo, Ciudad de México." data-en="Hubs: Dubai, Abu Dhabi, São Paulo, Mexico City.">
+          Hubs: Dubái, Abu Dabi, São Paulo, Ciudad de México.
+        </p>
+        <p class="region-card__focus" data-es="Capitales soberanos y familiares con apetito agresivo por el ultra-lujo experiencial y la exclusividad operativa (aduana propia, aeródromo)." data-en="Sovereign and family capitals with aggressive appetite for experiential ultra-luxury and operational exclusivity (own customs, aerodrome).">
+          Capitales soberanos y familiares con apetito agresivo por el ultra-lujo experiencial y la exclusividad operativa.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 4 — BANCA PRIVADA GLOBAL
+     ============================================================ -->
+<section id="banca">
+  <div class="container">
+    <div class="card-dark fade-up">
+      <span class="section-tag" data-es="Aliados Estratégicos" data-en="Strategic Allies">Aliados Estratégicos</span>
+      <h2 class="section-title" data-es="Los gigantes de la <em>Banca Privada</em> Global" data-en="The giants of Global <em>Private Banking</em>">
+        Los gigantes de la <em>Banca Priva</em> Global
+      </h2>
+      <p class="section-intro" data-es="Los bancos patrimoniales globales canalizan el flujo masivo de clientes UHNWI (Ultra-High-Net-Worth Individuals, +30 M$ líquidos). Sus departamentos de Lifestyle Management y Wealth Planners son el vehículo perfecto para introducir la membresía sin publicidad masiva." data-en="Global wealth banks channel the massive flow of UHNWI clients (Ultra-High-Net-Worth Individuals, $30M+ liquid). Their Lifestyle Management departments and Wealth Planners are the perfect vehicle to introduce membership without mass advertising.">
+        Los bancos patrimoniales globales canalizan el flujo masivo de clientes UHNWI (Ultra-High-Net-Worth Individuals, +30 M$ líquidos).
+      </p>
+
+      <div class="banks-grid">
+        <div class="bank-col">
+          <h4 data-es="Suiza" data-en="Switzerland">Suiza<span data-es="Centros neurálgicos tradicionales" data-en="Traditional nerve centers">Centros neurálgicos tradicionales</span></h4>
+          <ul>
+            <li>UBS <em data-es="(mayor gestor mundial tras Credit Suisse)" data-en="(world's largest wealth manager after Credit Suisse)">(mayor gestor mundial)</em></li>
+            <li>Julius Bär</li>
+            <li>Pictet</li>
+          </ul>
+        </div>
+
+        <div class="bank-col">
+          <h4 data-es="Estados Unidos" data-en="United States">Estados Unidos<span data-es="Mercado UHNWI más maduro" data-en="Most mature UHNWI market">Mercado UHNWI más maduro</span></h4>
+          <ul>
+            <li>Morgan Stanley Wealth Management</li>
+            <li>J.P. Morgan Private Bank</li>
+            <li>Bank of America — BofA Global Wealth</li>
+            <li>Goldman Sachs Private Wealth Management</li>
+          </ul>
+        </div>
+
+        <div class="bank-col">
+          <h4 data-es="Europa / Asia" data-en="Europe / Asia">Europa / Asia<span data-es="Red global multijurisdiccional" data-en="Multi-jurisdictional global network">Red global multijurisdiccional</span></h4>
+          <ul>
+            <li>HSBC Private Banking</li>
+            <li>BNP Paribas Wealth Management</li>
+            <li>Standard Chartered</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN 5 — ESTRATEGIA DE CAPTACIÓN
+     ============================================================ -->
+<section id="estrategia">
+  <div class="container">
+    <div class="fade-up" style="text-align:center;">
+      <span class="section-tag" data-es="Aplicación Estratégica" data-en="Strategic Application">Aplicación Estratégica</span>
+      <h2 class="section-title" style="margin-left:auto;margin-right:auto;" data-es="Dos vías directas de <em>captación</em>" data-en="Two direct <em>acquisition</em> channels">
+        Dos vías directas de <em>captación</em>
+      </h2>
+      <p class="section-intro" style="margin-left:auto;margin-right:auto;" data-es="Segmentamos la campaña en dos frentes complementarios: captación top-down de Family Offices y alianzas B2B con despachos de Banca Privada, ambos con foco geográfico en los hubs de mayor densidad UHNWI." data-en="We segment the campaign into two complementary fronts: top-down Family Office acquisition and B2B alliances with Private Banking desks, both geographically focused on the highest-density UHNWI hubs.">
+        Segmentamos la campaña en dos frentes complementarios: captación top-down de Family Offices y alianzas B2B con despachos de Banca Privada.
+      </p>
+    </div>
+
+    <div class="strategy-grid">
+      <div class="strategy-card fade-up">
+        <div class="strategy-card__num">01</div>
+        <span class="strategy-card__tag" data-es="Vía Directa · Top-Down" data-en="Direct Channel · Top-Down">Vía Directa · Top-Down</span>
+        <h4 data-es="Captación Directa de Family Offices" data-en="Direct Family Office Acquisition">Captación Directa de Family Offices</h4>
+        <p data-es="Enfoque en los Chief Investment Officers (CIOs) y Family Office Principals. Vendemos la membresía no como un activo recreativo, sino como una copropiedad o refugio soberano de ultra-seguridad y longevidad." data-en="Focus on Chief Investment Officers (CIOs) and Family Office Principals. We sell membership not as a recreational asset, but as a co-ownership or sovereign ultra-security and longevity refuge.">
+          Enfoque en los Chief Investment Officers (CIOs) y Family Office Principals.
+        </p>
+        <ul>
+          <li data-es="Zúrich — Family Offices centroeuropeos" data-en="Zurich — Central European Family Offices">Zúrich — Family Offices centroeuropeos</li>
+          <li data-es="Singapur — nueva riqueza APAC" data-en="Singapore — new APAC wealth">Singapur — nueva riqueza APAC</li>
+          <li data-es="Nueva York — fortunas financieras tradicionales" data-en="New York — traditional financial fortunes">Nueva York — fortunas financieras tradicionales</li>
+          <li data-es="Miami — gateway latino y familias UHNWI" data-en="Miami — Latin gateway and UHNWI families">Miami — gateway latino y familias UHNWI</li>
+        </ul>
+      </div>
+
+      <div class="strategy-card fade-up">
+        <div class="strategy-card__num">02</div>
+        <span class="strategy-card__tag" data-es="Vía B2B · Referral Agreements" data-en="B2B Channel · Referral Agreements">Vía B2B · Referral Agreements</span>
+        <h4 data-es="Alianzas B2B con Banca Privada" data-en="B2B Alliances with Private Banking">Alianzas B2B con Banca Privada</h4>
+        <p data-es="Establecemos acuerdos de recomendación (Referral / Introducing Broker Agreements) con los directores de cuentas UHNWI, permitiéndoles ofrecer la membresía como un beneficio de valor añadido para sus clientes más selectos." data-en="We establish referral agreements (Referral / Introducing Broker Agreements) with UHNWI account directors, allowing them to offer membership as an added-value benefit for their most select clients.">
+          Establecemos acuerdos de recomendación (Referral / Introducing Broker Agreements) con los directores de cuentas UHNWI.
+        </p>
+        <ul>
+          <li data-es="J.P. Morgan Private Bank — Miami &amp; Nueva York" data-en="J.P. Morgan Private Bank — Miami &amp; New York">J.P. Morgan Private Bank — Miami &amp; Nueva York</li>
+          <li data-es="UBS — Miami &amp; Zúrich" data-en="UBS — Miami &amp; Zurich">UBS — Miami &amp; Zúrich</li>
+          <li data-es="Goldman Sachs Private WM — Nueva York" data-en="Goldman Sachs Private WM — New York">Goldman Sachs Private WM — Nueva York</li>
+          <li data-es="HSBC / BNP Paribas — APAC &amp; Europa" data-en="HSBC / BNP Paribas — APAC &amp; Europe">HSBC / BNP Paribas — APAC &amp; Europa</li>
+          <li data-es="Strategic Advisory Fee: $50.000 USD por miembro colocado" data-en="Strategic Advisory Fee: $50,000 USD per successfully placed member">Strategic Advisory Fee: $50.000 USD por miembro colocado</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     SECCIÓN — INSTITUTIONAL REFERRAL & PLACEMENT AGREEMENT
+     ============================================================ -->
+<section id="referral">
+  <div class="container">
+    <div class="referral-card fade-up">
+      <div class="referral-header">
+        <span class="section-tag" data-es="Acuerdo Institucional de Referimiento" data-en="Institutional Referral &amp; Placement Agreement">Acuerdo Institucional de Referimiento</span>
+        <h2 data-es="Asesoría Estratégica y <em>Asignación de Referimientos</em>" data-en="Strategic Advisory &amp; <em>Referral Allocation</em>">
+          Asesoría Estratégica y <em>Asignación de Referimientos</em>
+        </h2>
+        <p data-es="En reconocimiento al rol clave de asesoría desempeñado por Wealth Managers, Family Office Principals e intermediarios financieros acreditados en la introducción de candidatos elegibles a nuestro ecosistema insular privado." data-en="In recognition of the key advisory role played by Wealth Managers, Family Office Principals, and accredited financial intermediaries in introducing eligible candidates to our private island ecosystem.">
+          En reconocimiento al rol clave de asesoría desempeñado por Wealth Managers, Family Office Principals e intermediarios financieros acreditados.
+        </p>
+      </div>
+
+      <div class="referral-figure-box fade-up">
+        <div class="amount">$50,000<sup> USD</sup></div>
+        <div class="label" data-es="Tarifa de Asesoría Estratégica · por miembro colocado" data-en="Strategic Advisory Fee · per placed member">Tarifa de Asesoría Estratégica · por miembro colocado</div>
+      </div>
+
+      <div class="referral-grid">
+        <div class="referral-block fade-up">
+          <div class="referral-block__num">01</div>
+          <h4 data-es="Asignación de Colocación" data-en="Placement Allocation">Asignación de Colocación</h4>
+          <p data-es="Se otorgará una <strong>Tarifa de Asesoría Estratégica de $50.000 USD</strong> por cada candidato miembro introducido con éxito que cumpla todos los requisitos de Compliance, KYC/AML del proyecto y reciba la autorización final del Comité de Admisiones del Club." data-en="A <strong>$50,000 USD Strategic Advisory Fee</strong> shall be awarded for each successfully introduced member candidate who fulfills all property Compliance, KYC/AML requirements, and receives final clearance from the Club Admissions Committee.">
+            Se otorgará una Tarifa de Asesoría Estratégica de $50.000 USD por cada candidato miembro introducido con éxito.
+          </p>
+        </div>
+        <div class="referral-block fade-up">
+          <div class="referral-block__num">02</div>
+          <h4 data-es="Protocolo de Liquidación" data-en="Settlement Protocol">Protocolo de Liquidación</h4>
+          <p data-es="La tarifa de asesoría se abonará de forma <strong>directa y confidencial</strong> dentro de los quince (15) días hábiles siguientes a la aceptación formal del candidato y al pago de la cuota inicial de admisión." data-en="The advisory fee will be disbursed <strong>directly and confidentially</strong> within fifteen (15) business days following the formal acceptance of the candidate and the execution of the initial joining fee.">
+            La tarifa de asesoría se abonará de forma directa y confidencial dentro de los 15 días hábiles.
+          </p>
+        </div>
+        <div class="referral-block fade-up">
+          <div class="referral-block__num">03</div>
+          <h4 data-es="Gobernanza Institucional" data-en="Institutional Governance">Gobernanza Institucional</h4>
+          <p data-es="Todos los acuerdos de introducción se conducen bajo <strong>estrictos términos de no divulgación</strong>, asegurando el cumplimiento de los marcos regulatorios financieros globales y la confidencialidad institucional." data-en="All introducing arrangements are conducted under <strong>strict non-disclosure terms</strong>, ensuring compliance with global financial regulatory frameworks and institutional confidentiality.">
+            Todos los acuerdos de introducción se conducen bajo estrictos términos de no divulgación.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     CTA FINAL — con MEMBEACH.PNG de fondo
+     ============================================================ -->
+<section class="cta-final">
+  <h2 data-es="Solicite su <em>invitación</em> al Club" data-en="Request your Club <em>invitation</em>">Solicite su <em>invitación</em> al Club</h2>
+  <p data-es="La membresía es por invitación y referimiento exclusivo. Nuestro equipo patrimonial confirmará su elegibilidad en un plazo de 72 horas." data-en="Membership is by invitation and exclusive referral only. Our wealth team will confirm your eligibility within 72 hours.">
+    La membresía es por invitación y referimiento exclusivo. Nuestro equipo patrimonial confirmará su elegibilidad en un plazo de 72 horas.
+  </p>
+  <a href="mailto:members@laporcada.ecoresort?subject=Membership%20Inquiry%20%E2%80%94%20La%20Porcada%20Club" class="btn btn--primary" data-es="Escribir al Despacho Patrimonial" data-en="Write to the Wealth Office">Escribir al Despacho Patrimonial</a>
+
+  <div class="cta-final__logos">
+    <img src="images/ECORESORT.PNG" alt="EcoResort La Porcada">
+    <div class="vbar"></div>
+    <img src="images/LOGO.PNG" alt="Takyma Investment Pioneer">
+  </div>
+</section>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer>
+  <div class="footer__brand">EcoResort <span>La Porcada</span></div>
+  <div class="footer__promo" data-es="Club Privado · Panamá" data-en="Private Club · Panama">Club Privado · Panamá</div>
+  <div class="footer__copy">
+    © 2026 <strong>ECORESORT LA PORCADA</strong> · <span data-es="por" data-en="by">por</span> <strong>TAKYMA INVESTMENT PIONEER</strong> · <span data-es="Todos los derechos reservados" data-en="All rights reserved">Todos los derechos reservados</span>
+  </div>
+</footer>
+
+<!-- ============================================================
+     SCRIPT — Bilingüe + Animaciones fade-up
+     ============================================================ -->
+<script>
+(function () {
+  const langBtns = document.querySelectorAll('.lang-btn');
+  const html = document.documentElement;
+
+  function applyLang(lang) {
+    document.querySelectorAll('[data-es]').forEach(el => {
+      const txt = el.getAttribute('data-' + lang);
+      if (txt) {
+        // Permitir HTML en los data-attributes (em, strong, sup)
+        el.innerHTML = txt;
+      }
+    });
+    html.lang = lang;
+    langBtns.forEach(b => b.classList.toggle('active', b.dataset.lang === lang));
+    try { localStorage.setItem('laporcada-lang', lang); } catch (e) {}
+  }
+
+  // Idioma inicial: guardado o por defecto español
+  let initial = 'es';
+  try {
+    const saved = localStorage.getItem('laporcada-lang');
+    if (saved === 'es' || saved === 'en') initial = saved;
+  } catch (e) {}
+
+  applyLang(initial);
+
+  langBtns.forEach(btn => {
+    btn.addEventListener('click', () => applyLang(btn.dataset.lang));
+  });
+
+  // Animación fade-up al hacer scroll
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('in');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.15 });
+
+  document.querySelectorAll('.fade-up').forEach(el => io.observe(el));
+})();
+</script>
+
+</body>
+</html>
