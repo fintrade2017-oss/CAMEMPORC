@@ -1319,7 +1319,208 @@ footer {
   opacity: 1;
   transform: translateY(0);
 }
+
+/* ============ SIMULADOR DE RECOMPRA ============ */
+#simulador {
+  background:
+    linear-gradient(180deg, rgba(10,46,54,.55) 0%, rgba(20,73,82,.45) 100%);
+}
+.sim-panel {
+  background: rgba(250,247,240,.97);
+  color: var(--ink-900);
+  border-radius: 4px;
+  padding: 48px 40px;
+  box-shadow: var(--shadow-lg);
+  border-top: 3px solid var(--gold-500);
+}
+.sim-controls {
+  background: rgba(10,46,54,.04);
+  border: 1px solid rgba(10,46,54,.1);
+  border-radius: 4px;
+  padding: 28px 26px;
+}
+.sim-input-label {
+  font-family: var(--ui);
+  font-size: 10px;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  color: var(--ink-700);
+  font-weight: 600;
+}
+.sim-value {
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--gold-600);
+}
+input[type="range"].sim-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 3px;
+  background: rgba(201,162,39,.25);
+  border-radius: 2px;
+  outline: none;
+  cursor: pointer;
+  margin-top: 6px;
+}
+input[type="range"].sim-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 18px; height: 18px;
+  background: linear-gradient(135deg, var(--gold-500), var(--gold-400));
+  border-radius: 50%;
+  cursor: pointer;
+  box-shadow: 0 2px 8px rgba(201,162,39,.55);
+  border: 2px solid #fff;
+}
+input[type="range"].sim-range::-moz-range-thumb {
+  width: 18px; height: 18px;
+  background: linear-gradient(135deg, var(--gold-500), var(--gold-400));
+  border-radius: 50%;
+  cursor: pointer;
+  border: 2px solid #fff;
+}
+.tier-btn {
+  font-family: var(--ui);
+  font-size: 10px;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  font-weight: 600;
+  padding: 10px 6px;
+  border-radius: 2px;
+  background: #fff;
+  color: var(--ink-700);
+  border: 1px solid rgba(10,46,54,.15);
+  cursor: pointer;
+  transition: all .25s ease;
+  text-align: center;
+}
+.tier-btn.active {
+  background: linear-gradient(135deg, var(--gold-500), var(--gold-400));
+  color: var(--teal-900);
+  border-color: var(--gold-400);
+  box-shadow: 0 4px 12px rgba(201,162,39,.35);
+}
+.tier-btn:hover:not(.active) {
+  background: rgba(201,162,39,.1);
+  border-color: var(--gold-500);
+}
+.sim-status-badge {
+  display: inline-block;
+  padding: 5px 14px;
+  font-family: var(--ui);
+  font-size: 10px;
+  letter-spacing: .22em;
+  text-transform: uppercase;
+  font-weight: 600;
+  border-radius: 2px;
+}
+.sim-status--locked {
+  background: rgba(180, 40, 40, .1);
+  border: 1px solid rgba(180, 40, 40, .45);
+  color: #b34040;
+}
+.sim-status--active {
+  background: rgba(201,162,39,.15);
+  border: 1px solid rgba(201,162,39,.55);
+  color: var(--gold-600);
+}
+.sim-status--floor {
+  background: rgba(27, 94, 106, .15);
+  border: 1px solid var(--teal-700);
+  color: var(--teal-700);
+}
+.sim-kpi {
+  background: rgba(10,46,54,.04);
+  border: 1px solid rgba(10,46,54,.1);
+  border-radius: 4px;
+  padding: 18px 18px;
+}
+.sim-kpi--highlight {
+  background: linear-gradient(135deg, rgba(201,162,39,.12), rgba(212,175,55,.05));
+  border: 1px solid rgba(201,162,39,.45);
+  border-left: 4px solid var(--gold-500);
+}
+.sim-kpi-label {
+  font-family: var(--ui);
+  font-size: 9.5px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--ink-700);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 6px;
+}
+.sim-kpi-value {
+  font-family: var(--serif);
+  font-size: 26px;
+  font-weight: 700;
+  color: var(--ink-900);
+  line-height: 1;
+}
+.sim-kpi-value--gold { color: var(--gold-600); }
+.sim-floor-callout {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 8px 16px;
+  background: var(--teal-900);
+  border-radius: 2px;
+  border: 1px solid var(--gold-500);
+}
+.sim-floor-callout .amt {
+  font-family: var(--serif);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--gold-400);
+  line-height: 1;
+}
+.sim-floor-callout .cap {
+  display: block;
+  font-family: var(--ui);
+  font-size: 8.5px;
+  letter-spacing: .25em;
+  text-transform: uppercase;
+  color: var(--cream-200);
+  font-weight: 500;
+  margin-top: 4px;
+}
+.sim-formula-card {
+  background: rgba(10,46,54,.04);
+  border: 1px solid rgba(10,46,54,.1);
+  border-top: 2px solid var(--gold-500);
+  border-radius: 4px;
+  padding: 22px 20px;
+  text-align: center;
+}
+.sim-formula-label {
+  font-family: var(--ui);
+  font-size: 10px;
+  letter-spacing: .2em;
+  text-transform: uppercase;
+  color: var(--ink-700);
+  font-weight: 600;
+  display: block;
+  margin-bottom: 10px;
+}
+.sim-formula-note {
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: 13px;
+  color: var(--ink-700);
+  line-height: 1.5;
+  margin-top: 8px;
+}
+@media (max-width: 760px) {
+  .sim-panel { padding: 32px 22px; }
+  .sim-controls { padding: 22px 18px; }
+}
 </style>
+
+<!-- ============ LIBRERÍAS DEL SIMULADOR DE RECOMPRA ============ -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
 </head>
 <body>
 
@@ -1591,6 +1792,155 @@ footer {
           Esta cláusula forma parte integral del Contrato de Membresía del Club Executives y se rige por las leyes de la República de Panamá.
         </span>
       </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ============================================================
+     SECCIÓN — SIMULADOR DE RECOMPRA Y SUELO DE LIQUIDEZ
+     ============================================================ -->
+<section id="simulador">
+  <div class="container">
+    <div class="fade-up" style="text-align:center; margin-bottom: 40px;">
+      <span class="section-tag" data-es="Herramienta Patrimonial Interactiva" data-en="Interactive Wealth Tool">Herramienta Patrimonial Interactiva</span>
+      <h2 class="section-title" style="margin-left:auto;margin-right:auto;" data-es="Simulador de <em>Recompra</em> y Suelo de Liquidez" data-en="<em>Redemption</em> &amp; Liquidity Floor Simulator">
+        Simulador de <em>Recompra</em> y Suelo de Liquidez
+      </h2>
+      <p class="section-intro" style="margin-left:auto;margin-right:auto;" data-es="Visualice en tiempo real el valor de recompra de su membresía bajo la cláusula contractual del Club Executives: lockup de 36 meses, deducción anual del 5% sobre valor nominal y suelo absoluto garantizado de $150.000 USD." data-en="Visualize in real time the redemption value of your membership under the Club Executives contractual clause: 36-month lockup, 5% annual deduction on nominal value and an absolute guaranteed floor of $150,000 USD.">
+        Visualice en tiempo real el valor de recompra de su membresía bajo la cláusula contractual del Club Executives: lockup de 36 meses, deducción anual del 5% sobre valor nominal y suelo absoluto garantizado de $150.000 USD.
+      </p>
+    </div>
+
+    <div class="sim-panel fade-up">
+
+      <!-- Algoritmo Matemático -->
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+        <div class="sim-formula-card">
+          <span class="sim-formula-label" data-es="1. Ventana de Ejercicio" data-en="1. Exercise Window">1. Ventana de Ejercicio</span>
+          <div id="formula-lockup"></div>
+          <p class="sim-formula-note" data-es="Bloqueo obligatorio de 36 meses." data-en="Mandatory 36-month lockup.">Bloqueo obligatorio de 36 meses.</p>
+        </div>
+        <div class="sim-formula-card">
+          <span class="sim-formula-label" data-es="2. Valor Neto de Recompra" data-en="2. Net Redemption Value">2. Valor Neto de Recompra</span>
+          <div id="formula-v"></div>
+          <p class="sim-formula-note" data-es="Deducción del 5% anual sobre nominal." data-en="5% annual deduction on nominal value.">Deducción del 5% anual sobre nominal.</p>
+        </div>
+        <div class="sim-formula-card">
+          <span class="sim-formula-label" data-es="3. Pago Final con Suelo" data-en="3. Final Payout with Floor">3. Pago Final con Suelo</span>
+          <div id="formula-r"></div>
+          <p class="sim-formula-note" data-es="Suelo absoluto de $150.000 USD." data-en="Absolute $150,000 USD floor.">Suelo absoluto de $150.000 USD.</p>
+        </div>
+      </div>
+
+      <!-- Dashboard Interactivo -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+
+        <!-- Panel de Control -->
+        <div class="sim-controls">
+          <h3 class="serif" style="font-size: 22px; color: var(--ink-900); font-weight: 500; margin: 0 0 22px; padding-bottom: 12px; border-bottom: 1px solid rgba(10,46,54,.12);" data-es="Parámetros de Simulación" data-en="Simulation Parameters">Parámetros de Simulación</h3>
+
+          <div style="margin-bottom: 22px;">
+            <span class="sim-input-label" data-es="Tier de Membresía" data-en="Membership Tier">Tier de Membresía</span>
+            <div class="grid grid-cols-2 gap-2" style="margin-top: 8px;">
+              <button class="tier-btn" data-tier="150000">Tier I · $150K</button>
+              <button class="tier-btn active" data-tier="250000">Tier II · $250K</button>
+              <button class="tier-btn" data-tier="500000">Tier III · $500K</button>
+              <button class="tier-btn" data-tier="1000000">Founder · $1M</button>
+            </div>
+          </div>
+
+          <div style="margin-bottom: 22px;">
+            <div style="display:flex; justify-content: space-between; align-items: baseline;">
+              <span class="sim-input-label" data-es="Capital Nominal" data-en="Nominal Capital">Capital Nominal</span>
+              <span id="val-capital" class="sim-value">$250,000</span>
+            </div>
+            <input type="range" id="input-capital" class="sim-range" min="150000" max="1000000" step="10000" value="250000">
+          </div>
+
+          <div style="margin-bottom: 22px;">
+            <div style="display:flex; justify-content: space-between; align-items: baseline;">
+              <span class="sim-input-label" data-es="Horizonte Temporal" data-en="Time Horizon">Horizonte Temporal</span>
+              <span id="val-meses" class="sim-value">48 meses</span>
+            </div>
+            <input type="range" id="input-meses" class="sim-range" min="0" max="120" step="1" value="48">
+            <div style="display:flex; justify-content: space-between; font-family: var(--ui); font-size: 9.5px; letter-spacing: .15em; color: var(--ink-700); margin-top: 6px; text-transform: uppercase;">
+              <span>0</span>
+              <span style="color: var(--gold-600);" data-es="↑ 36m lockup" data-en="↑ 36m lockup">↑ 36m lockup</span>
+              <span>120</span>
+            </div>
+          </div>
+
+          <div style="margin-bottom: 22px;">
+            <div style="display:flex; justify-content: space-between; align-items: baseline;">
+              <span class="sim-input-label" data-es="Deducción Anual" data-en="Annual Deduction">Deducción Anual</span>
+              <span id="val-deduction" class="sim-value">5.0%</span>
+            </div>
+            <input type="range" id="input-deduction" class="sim-range" min="0" max="10" step="0.5" value="5.0">
+          </div>
+
+          <div style="background: linear-gradient(135deg, rgba(201,162,39,.1), rgba(212,175,55,.04)); border: 1px solid rgba(201,162,39,.35); border-left: 3px solid var(--gold-500); border-radius: 4px; padding: 16px 18px;">
+            <div style="display:flex; justify-content: space-between; align-items: center;">
+              <div>
+                <span class="sim-input-label" style="color: var(--gold-600);" data-es="Suelo de Liquidez" data-en="Liquidity Floor">Suelo de Liquidez</span>
+                <span class="serif" style="font-style: italic; font-size: 12px; color: var(--ink-700); display: block; margin-top: 2px;" data-es="Umbral contractual mínimo" data-en="Contractual minimum threshold">Umbral contractual mínimo</span>
+              </div>
+              <span class="serif" style="font-size: 28px; font-weight: 700; color: var(--gold-600);">$150K</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Gráfico + KPIs -->
+        <div class="lg:col-span-2">
+          <div style="display:flex; justify-content: space-between; align-items: flex-start; margin-bottom: 14px; gap: 12px; flex-wrap: wrap;">
+            <h3 class="serif" style="font-size: 22px; color: var(--ink-900); font-weight: 500; margin: 0;" data-es="Evolución del Valor de Recompra" data-en="Redemption Value Evolution">Evolución del Valor de Recompra</h3>
+            <span id="status-badge"></span>
+          </div>
+          <div style="position: relative; height: 320px; width: 100%;">
+            <canvas id="chartEvolucion"></canvas>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3" style="margin-top: 22px; padding-top: 20px; border-top: 1px solid rgba(10,46,54,.12);">
+            <div class="sim-kpi">
+              <span class="sim-kpi-label" data-es="Valor Nominal" data-en="Nominal Value">Valor Nominal</span>
+              <span id="res-nominal" class="sim-kpi-value">$0</span>
+            </div>
+            <div class="sim-kpi">
+              <span class="sim-kpi-label" data-es="Deducción Acumulada" data-en="Accumulated Deduction">Deducción Acumulada</span>
+              <span id="res-deduction" class="sim-kpi-value">0%</span>
+            </div>
+            <div class="sim-kpi sim-kpi--highlight">
+              <span class="sim-kpi-label" style="color: var(--gold-600);" data-es="Recompra Resultante" data-en="Resulting Redemption">Recompra Resultante</span>
+              <span id="res-recompra" class="sim-kpi-value sim-kpi-value--gold">$0</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Ejemplo trabajado -->
+      <div style="margin-top: 40px; padding-top: 32px; border-top: 1px solid rgba(10,46,54,.12);">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6" style="align-items: center;">
+          <div class="md:col-span-2">
+            <span class="section-tag" style="color: var(--gold-600);" data-es="Ejemplo de Aplicación" data-en="Worked Example">Ejemplo de Aplicación</span>
+            <h4 class="serif" style="font-size: 26px; color: var(--ink-900); font-weight: 500; margin: 14px 0 12px;" data-es="Caso Tier II a 4 años de operación" data-en="Tier II case at 4 years of operation">
+              Caso Tier II a 4 años de operación
+            </h4>
+            <p class="serif" style="font-style: italic; font-size: 17px; color: var(--ink-700); line-height: 1.6; margin: 0;" data-es="Una membresía <strong style='color: var(--gold-600); font-style: normal;'>Tier II de $250.000 USD</strong> cuyos derechos sean ejercidos al cabo de 4 años de operación activa del resort recibirá un reembolso de <strong style='color: var(--gold-600); font-style: normal;'>$200.000 USD</strong> ($250.000 nominales menos un 20% de amortización acumulada)." data-en="A <strong style='color: var(--gold-600); font-style: normal;'>Tier II membership of $250,000 USD</strong> whose rights are exercised after 4 years of active resort operation will receive a <strong style='color: var(--gold-600); font-style: normal;'>$200,000 USD</strong> refund ($250,000 nominal less 20% accumulated amortization).">
+              Una membresía Tier II de $250.000 USD cuyos derechos sean ejercidos al cabo de 4 años de operación activa del resort recibirá un reembolso de $200.000 USD.
+            </p>
+          </div>
+          <div style="text-align: center; padding: 28px 24px; background: linear-gradient(135deg, var(--teal-800), var(--teal-900)); border-left: 4px solid var(--gold-400); border-radius: 4px;">
+            <div class="serif" style="font-size: 44px; font-weight: 700; color: var(--gold-400); line-height: 1;">$200K</div>
+            <div style="font-family: var(--ui); font-size: 10px; letter-spacing: .22em; text-transform: uppercase; color: var(--cream-200); margin-top: 8px; font-weight: 600;" data-es="Reembolso a 4 años" data-en="Refund at year 4">Reembolso a 4 años</div>
+            <div class="sim-floor-callout">
+              <span class="amt">$150,000</span>
+              <span class="cap" data-es="Suelo garantizado" data-en="Guaranteed floor">Suelo garantizado</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
     </div>
   </div>
 </section>
@@ -1975,6 +2325,176 @@ footer {
   }, { threshold: 0.15 });
 
   document.querySelectorAll('.fade-up').forEach(el => io.observe(el));
+})();
+</script>
+
+<!-- ============================================================
+     SCRIPT — Simulador de Recompra
+     ============================================================ -->
+<script>
+(function () {
+  const FLOOR = 150000;
+  const LOCKUP = 36;
+
+  function renderFormulas() {
+    if (typeof katex === 'undefined') { setTimeout(renderFormulas, 200); return; }
+    katex.render("\\mathcal{E}(t) = \\begin{cases} 0 & t < 36 \\;\\text{(lockup)} \\\\ 1 & t \\geq 36 \\end{cases}", document.getElementById('formula-lockup'), {throwOnError: false});
+    katex.render("V(t) = C_0 \\cdot \\left(1 - \\delta \\cdot \\tfrac{t}{12}\\right)", document.getElementById('formula-v'), {throwOnError: false});
+    katex.render("R(t) = \\max\\!\\left(V(t) \\cdot \\mathcal{E}(t),\\; F\\right)", document.getElementById('formula-r'), {throwOnError: false});
+  }
+  renderFormulas();
+
+  const inCapital   = document.getElementById('input-capital');
+  const inMeses     = document.getElementById('input-meses');
+  const inDeduction = document.getElementById('input-deduction');
+  const valCapital   = document.getElementById('val-capital');
+  const valMeses     = document.getElementById('val-meses');
+  const valDeduction = document.getElementById('val-deduction');
+  const resNominal   = document.getElementById('res-nominal');
+  const resDeduction = document.getElementById('res-deduction');
+  const resRecompra  = document.getElementById('res-recompra');
+  const statusBadge  = document.getElementById('status-badge');
+
+  const fmtUSD = new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD', maximumFractionDigits: 0 });
+
+  const i18n = {
+    es: {
+      exercisable: 'EJERCITABLE',
+      blocked: 'BLOQUEADO',
+      lockupRemain: m => 'LOCKUP · ' + m + 'M RESTANTES',
+      floorActive: 'SUELO ACTIVO',
+      months: t => t + ' meses (' + (t/12).toFixed(1) + ' años)'
+    },
+    en: {
+      exercisable: 'EXERCISABLE',
+      blocked: 'BLOCKED',
+      lockupRemain: m => 'LOCKUP · ' + m + 'M REMAINING',
+      floorActive: 'FLOOR ACTIVE',
+      months: t => t + ' months (' + (t/12).toFixed(1) + ' years)'
+    }
+  };
+  let currentLang = 'es';
+
+  const langObserver = new MutationObserver(() => {
+    currentLang = document.documentElement.lang === 'en' ? 'en' : 'es';
+    update();
+  });
+  langObserver.observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+
+  function initChart() {
+    if (typeof Chart === 'undefined') { setTimeout(initChart, 200); return; }
+    const ctx = document.getElementById('chartEvolucion').getContext('2d');
+    window.__simChart = new Chart(ctx, {
+      type: 'line',
+      data: {
+        labels: Array.from({length: 121}, (_, i) => i),
+        datasets: [
+          { label: 'Valor Nominal C0', borderColor: '#94a3b8', borderDash: [5, 5], data: [], pointRadius: 0, borderWidth: 1.5 },
+          { label: 'Valor de Recompra R(t)', borderColor: '#C9A227', backgroundColor: 'rgba(201, 162, 39, 0.12)', fill: true, data: [], pointRadius: 0, borderWidth: 2.5 },
+          { label: 'Suelo de Liquidez $150K', borderColor: '#1B5E6A', borderDash: [3, 5], data: Array(121).fill(FLOOR), pointRadius: 0, borderWidth: 1.2 },
+          { label: 'Punto seleccionado', data: [], pointRadius: 6, pointHoverRadius: 7, showLine: false, pointBackgroundColor: '#0A2E36', pointBorderColor: '#D4AF37', pointBorderWidth: 2 }
+        ]
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        interaction: { mode: 'index', intersect: false },
+        plugins: {
+          legend: { labels: { color: '#2A3A3D', font: { family: 'Montserrat', size: 11, weight: '500' }, filter: (item) => item.text !== 'Punto seleccionado', boxWidth: 14, padding: 12 } },
+          tooltip: {
+            mode: 'index', intersect: false,
+            backgroundColor: 'rgba(10, 46, 54, 0.96)', borderColor: '#D4AF37', borderWidth: 1,
+            titleColor: '#E5C766', bodyColor: '#FAF7F0',
+            titleFont: { family: 'Montserrat', size: 11, weight: '600' }, bodyFont: { family: 'Inter', size: 12 },
+            padding: 12,
+            callbacks: {
+              title: items => (currentLang === 'en' ? 'Month ' : 'Mes ') + items[0].label,
+              label: ctx => { if (ctx.parsed.y === null) return null; return ctx.dataset.label + ': ' + fmtUSD.format(ctx.parsed.y); },
+              filter: ctx => ctx.dataset.label !== 'Punto seleccionado'
+            }
+          }
+        },
+        scales: {
+          x: { title: { display: true, text: 'Meses', color: '#2A3A3D', font: { family: 'Montserrat', size: 11 } }, ticks: { color: '#2A3A3D', font: { family: 'Inter' } }, grid: { color: 'rgba(10, 46, 54, 0.06)' } },
+          y: { ticks: { color: '#2A3A3D', font: { family: 'Inter' }, callback: v => '$' + (v/1000) + 'k' }, grid: { color: 'rgba(10, 46, 54, 0.06)' }, beginAtZero: false }
+        }
+      }
+    });
+    update();
+  }
+  initChart();
+
+  function update() {
+    if (!window.__simChart) return;
+    const C0 = parseFloat(inCapital.value);
+    const t = parseInt(inMeses.value);
+    const delta = parseFloat(inDeduction.value) / 100;
+    const L = i18n[currentLang];
+
+    valCapital.textContent = fmtUSD.format(C0);
+    valMeses.textContent = L.months(t);
+    valDeduction.textContent = (delta * 100).toFixed(1) + '%';
+
+    const dataNominal = [];
+    const dataR = [];
+    const dataPoint = Array(121).fill(null);
+    for (let m = 0; m <= 120; m++) {
+      dataNominal.push(C0);
+      let r_m = null;
+      if (m >= LOCKUP) {
+        const years = m / 12;
+        const v_m = C0 * (1 - delta * years);
+        r_m = Math.max(v_m, FLOOR);
+      }
+      dataR.push(r_m);
+    }
+    if (t >= LOCKUP) {
+      const years = t / 12;
+      const v_t = C0 * (1 - delta * years);
+      dataPoint[t] = Math.max(v_t, FLOOR);
+    }
+
+    window.__simChart.data.datasets[0].data = dataNominal;
+    window.__simChart.data.datasets[1].data = dataR;
+    window.__simChart.data.datasets[3].data = dataPoint;
+    window.__simChart.options.scales.x.title.text = currentLang === 'en' ? 'Months' : 'Meses';
+    window.__simChart.update('none');
+
+    resNominal.textContent = fmtUSD.format(C0);
+
+    if (t >= LOCKUP) {
+      const years = t / 12;
+      const v_t = C0 * (1 - delta * years);
+      const r_t = Math.max(v_t, FLOOR);
+      const dedPct = delta * years * 100;
+      const isFloorActive = v_t <= FLOOR;
+
+      resDeduction.textContent = dedPct.toFixed(1) + '%';
+      resRecompra.textContent = fmtUSD.format(r_t);
+
+      if (isFloorActive) {
+        statusBadge.innerHTML = '<span class="sim-status-badge sim-status--floor">' + L.floorActive + '</span>';
+      } else {
+        statusBadge.innerHTML = '<span class="sim-status-badge sim-status--active">' + L.exercisable + '</span>';
+      }
+    } else {
+      resDeduction.textContent = '—';
+      resRecompra.textContent = L.blocked;
+      const remaining = LOCKUP - t;
+      statusBadge.innerHTML = '<span class="sim-status-badge sim-status--locked">' + L.lockupRemain(remaining) + '</span>';
+    }
+  }
+
+  [inCapital, inMeses, inDeduction].forEach(el => el.addEventListener('input', update));
+
+  document.querySelectorAll('.tier-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.tier-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      inCapital.value = btn.dataset.tier;
+      update();
+    });
+  });
 })();
 </script>
 
